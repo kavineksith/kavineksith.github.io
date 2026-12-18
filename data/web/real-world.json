@@ -11,7 +11,7 @@
         "Inventory",
         "Retail"
       ],
-      "lang": "PHP/Jquery/SCSS/MySQL",
+      "lang": "TypeScript",
       "status": "ongoing",
       "description": "A comprehensive web-based POS system for retail businesses, featuring inventory management, sales tracking, and customer insights.",
       "live_preview": "",
@@ -25,7 +25,7 @@
         "Business Site",
         "Stationery"
       ],
-      "lang": "HTML5/SCSS/JS/Jquery",
+      "lang": "TypeScript",
       "status": "completed",
       "description": "Top-rated book store offering premium stationery, printing, and communication services.",
       "live_preview": "https://lucky-bookshop.netlify.app/",
@@ -33,7 +33,7 @@
       "stack": [
         "HTML5",
         "CSS3",
-        "SCSS",
+        "TypeScript",
         "JavaScript",
         "Responsive Design",
         "SEO Optimised"
@@ -49,7 +49,7 @@
         "Fashion",
         "Lifestyle"
       ],
-      "lang": "HTML5/SCSS/JS/Jquery",
+      "lang": "TypeScript",
       "status": "completed",
       "description": "Beauty, Fashion & Lifestyle brand portfolio including Saloon Navodaa and more.",
       "live_preview": "https://navodaa.netlify.app/",
@@ -57,7 +57,7 @@
       "stack": [
         "HTML5",
         "CSS3",
-        "SCSS",
+        "TypeScript",
         "JavaScript",
         "Responsive Design",
         "SEO Optimised"
@@ -72,7 +72,7 @@
         "Audio Equipment",
         "E-commerce"
       ],
-      "lang": "HTML5/SCSS/JS/Jquery",
+      "lang": "TypeScript",
       "status": "completed",
       "description": "Premium destination for high-fidelity speakers and professional audio equipment.",
       "live_preview": "https://soundupmusicbox.netlify.app/",
@@ -80,7 +80,7 @@
       "stack": [
         "HTML5",
         "CSS3",
-        "SCSS",
+        "TypeScript",
         "JavaScript",
         "Responsive Design",
         "SEO Optimised"
