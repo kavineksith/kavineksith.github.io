@@ -4,37 +4,25 @@
       "id": "networking",
       "label": "Networking",
       "file": "networking.json",
-      "count": 4
+      "count": 5
     },
     {
       "id": "sysadmin",
       "label": "Sysadmin Tools",
       "file": "sysadmin.json",
-      "count": 7
+      "count": 11
     },
     {
       "id": "privacy",
       "label": "Privacy-Focused",
       "file": "privacy.json",
-      "count": 4
+      "count": 1
     },
     {
-      "id": "task-management",
-      "label": "Daily Task Management",
-      "file": "task-management.json",
+      "id": "ctf",
+      "label": "CTF Challenges",
+      "file": "ctf.json",
       "count": 2
-    },
-    {
-      "id": "it-support",
-      "label": "IT Support & Utilities",
-      "file": "it-support.json",
-      "count": 1
-    },
-    {
-      "id": "developer-tools",
-      "label": "Developer Tools",
-      "file": "developer-tools.json",
-      "count": 1
     }
   ]
 }

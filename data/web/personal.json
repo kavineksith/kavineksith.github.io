@@ -3,19 +3,42 @@
   "label": "Personal Projects",
   "projects": [
     {
-      "id": "numera-calculator-platform",
-      "title": "Numera Calculator Platform",
+      "id": "portfolio-showcase",
+      "title": "Portfolio Showcase — 12-Project Monorepo Gallery",
       "category": "personal",
       "tags": [
-        "Calculator",
-        "Next.js",
-        "Math Engine"
+        "Monorepo",
+        "Gallery",
+        "React",
+        "Static Sites"
       ],
       "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "SCSS",
+        "HTML"
+      ],
       "status": "completed",
-      "description": "A production-grade multi-mode (Standard, Scientific, Advanced) calculator built on Next.js 16 with a pure-TypeScript math engine using Decimal.js for arbitrary-precision arithmetic and a Prisma + SQLite backend for history and recovery.",
-      "source_code": "https://github.com/kavineksith/numera-calculator-platform",
-      "live_preview": ""
+      "icon": "bi bi-grid-fill",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "SCSS",
+        "GitHub Actions CI/CD",
+        "GitHub Pages"
+      ],
+      "highlights": [
+        "Single monorepo bundling 12 projects — 9 React/Vite/TypeScript apps and 3 static HTML/CSS/SCSS templates — into one hardened, deployable gallery",
+        "Every sub-project ships its own robots.txt; the repo ships a root robots.txt, sitemap.xml, MIT LICENSE and a full CI/CD + auto-update workflow set",
+        "Showcase UI lists every project with its tech stack (frameworks, libraries and exact fonts), filterable by type/category with an in-page iframe viewer",
+        "Pre-built projects/ output deploys to GitHub Pages with zero build step; deploy.yml regenerates the manifest, recompiles SCSS and rebuilds all apps on push"
+      ],
+      "description": "A GitHub Pages-hosted monorepo gallery bundling 9 React/Vite/TypeScript apps and 3 static HTML/CSS/SCSS templates, with a searchable showcase UI, per-project tech stacks, sitemap and CI/CD workflows.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase"
     },
     {
       "id": "glassmorphic-digital-clock",
@@ -27,40 +50,28 @@
         "Clock"
       ],
       "lang": "JavaScript",
-      "status": "completed",
-      "description": "A reusable, config-driven custom element (<digital-clock>) with glassmorphism styling, animated gradient borders, image/slideshow/neon backgrounds and full IANA timezone and locale support, usable with zero build step.",
-      "source_code": "https://github.com/kavineksith/glassmorphic-digital-clock",
-      "live_preview": ""
-    },
-    {
-      "id": "motefield",
-      "title": "Motefield",
-      "category": "personal",
-      "tags": [
-        "Particles",
-        "Canvas",
-        "Zero-Dependency"
+      "languages": [
+        "JavaScript",
+        "HTML",
+        "CSS"
       ],
-      "lang": "JavaScript",
       "status": "completed",
-      "description": "A tiny, dependency-free 2D-canvas particle field library with first-class support for custom icons and symbols (emoji, text, images, inline SVG and custom draw functions), plus five built-in presets and pointer interaction modes.",
-      "source_code": "https://github.com/kavineksith/motefield",
-      "live_preview": "https://kavineksith.github.io/motefield/index.html"
-    },
-    {
-      "id": "snow-effect-js",
-      "title": "snow-effect-js",
-      "category": "personal",
-      "tags": [
-        "Snow Effect",
-        "Canvas",
-        "Zero-Dependency"
+      "icon": "bi bi-clock-history",
+      "stack": [
+        "Web Components",
+        "Vanilla JS",
+        "CSS Glassmorphism",
+        "Config-driven JSON",
+        "Offline-first fonts"
       ],
-      "lang": "JavaScript",
-      "status": "completed",
-      "description": "A lightweight, zero-dependency canvas snow effect with low CPU/RAM/GPU use, supporting custom symbols, emoji, images and shapes falling in any direction. Also powers the festive snowfall on this portfolio.",
-      "source_code": "https://github.com/kavineksith/snow-effect-js",
-      "live_preview": "https://kavineksith.github.io/snow-effect-js/index.html"
+      "highlights": [
+        "Reusable config-driven <digital-clock> custom element — one script, infinite instances",
+        "Glassmorphism + liquid-glass styling with animated gradient borders and slideshow/neon backgrounds",
+        "12/24-hour formats, full timezone & locale support, runtime font/size switching, offline-first fonts with CDN fallback"
+      ],
+      "description": "A reusable, config-driven <digital-clock> web component with glassmorphic styling, animated gradient borders, image/slideshow backgrounds and full timezone support.",
+      "live_preview": "https://kavineksith.github.io/glassmorphic-digital-clock/",
+      "source_code": "https://github.com/kavineksith/glassmorphic-digital-clock"
     }
   ]
 }

@@ -1,0 +1,105 @@
+// =====================================================================
+// BASE — ground-level element styles: html, body, selection, scrollbar
+// =====================================================================
+
+html {
+  scroll-behavior: smooth;
+  // Respect user font-size preference (WCAG 1.4.4) — all rem/em sizing
+  // derives from this.
+  font-size: 100%;
+}
+
+body {
+  background-color: var(--slate-50);
+  color: var(--slate-900);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+// ---------------------------------------------------------------------
+// Selection — dark brand blue with white text (contrast ≈ 10:1)
+// ---------------------------------------------------------------------
+::selection {
+  background: var(--brand-800);
+  color: #fff;
+  text-shadow: none;
+}
+
+::-moz-selection {
+  background: var(--brand-800);
+  color: #fff;
+  text-shadow: none;
+}
+
+// Gradient text is transparent, so it needs its own selection colours:
+// pale blue with dark text stays legible even where the engine ignores
+// -webkit-text-fill-color inside ::selection.
+.text-gradient::selection,
+.text-gradient *::selection {
+  background: var(--brand-100);
+  color: var(--brand-800);
+  -webkit-text-fill-color: var(--brand-800);
+}
+
+.text-gradient::-moz-selection,
+.text-gradient *::-moz-selection {
+  background: var(--brand-100);
+  color: var(--brand-800);
+}
+
+// ---------------------------------------------------------------------
+// Scrollbar — Chrome / Safari / Edge
+// ---------------------------------------------------------------------
+::-webkit-scrollbar {
+  width: 0.625em;
+  height: 0.625em;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--slate-50);
+  border-radius: $radius-sm;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--slate-200);
+  border: 0.125em solid var(--slate-50);
+  border-radius: $radius-sm;
+
+  &:hover {
+    background: rgba(37, 99, 235, 0.4);
+  }
+}
+
+// Firefox
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f8fafc;
+}
+
+// ---------------------------------------------------------------------
+// Reduced motion — WCAG 2.3.3
+// ---------------------------------------------------------------------
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Keyboard focus — a visible ring on every interactive element
+// ---------------------------------------------------------------------
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 0.1875em solid var(--brand-600);
+  outline-offset: 0.1875em;
+  border-radius: $radius-sm;
+}

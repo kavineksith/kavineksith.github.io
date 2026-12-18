@@ -28,8 +28,10 @@
   }
 
   function safeIcon(cls) {
-    // Font Awesome classes only: letters, digits, dashes and spaces
-    return /^[a-z0-9 -]+$/i.test(cls || '') ? cls : 'fa-solid fa-link';
+    // Prefer the global FA→BI translator (assets/js/icon-map.js); fall back
+    // to accepting plain Bootstrap Icons class strings.
+    if (typeof window.mapIconClasses === 'function') return window.mapIconClasses(cls);
+    return /^[a-z0-9 -]+$/i.test(cls || '') ? cls : 'bi bi-link-45deg';
   }
 
   function getText(url) {

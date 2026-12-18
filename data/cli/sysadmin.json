@@ -3,20 +3,314 @@
   "label": "Sysadmin Tools",
   "projects": [
     {
-      "id": "linuxlab",
-      "title": "LinuxLab",
+      "id": "ssh-manager",
+      "title": "SSH Manager",
       "category": "sysadmin",
       "tags": [
-        "Linux",
-        "Bash",
-        "Training",
-        "Containers"
+        "SSH",
+        "Cryptography",
+        "Bash"
       ],
       "lang": "Shell",
+      "languages": [
+        "Shell",
+        "Bash"
+      ],
       "status": "completed",
-      "description": "A hands-on Linux practice lab with realistic scenario tasks, an automated grader, progressive hints, and progress tracking. Runs as a Podman/Docker container or installs natively on Debian-based hosts.",
-      "source_code": "https://github.com/kavineksith/linuxlab",
-      "live_preview": ""
+      "icon": "bi bi-key",
+      "stack": [
+        "Bash",
+        "OpenSSH",
+        "OpenSSL",
+        "ed25519/RSA/ECDSA",
+        "X.509",
+        "PEM"
+      ],
+      "highlights": [
+        "Single-file Bash utility for OpenSSH keys, random tokens, environment-variable secrets, SSH certificates, X.509 certificates and PEM files",
+        "Generate and validate ed25519, RSA and ECDSA keys; SSH certificate authority and signing",
+        "Stores tokens as export statements in a chmod 600 env file — secret-material safe by design"
+      ],
+      "description": "A single-file Bash utility for managing OpenSSH keys, random tokens, env-variable secrets, SSH certificates, X.509 certificates and PEM files.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/ssh-manager"
+    },
+    {
+      "id": "server-hardening-toolkit",
+      "title": "Server Hardening Toolkit",
+      "category": "sysadmin",
+      "tags": [
+        "Hardening",
+        "Security",
+        "Automation"
+      ],
+      "lang": "Shell",
+      "languages": [
+        "Shell",
+        "Bash"
+      ],
+      "status": "completed",
+      "icon": "bi bi-shield-lock",
+      "stack": [
+        "Bash",
+        "DRY function-library architecture",
+        "Automated hardening profiles"
+      ],
+      "highlights": [
+        "Professional, fully automated server hardening script with a DRY function-library architecture",
+        "Every hardening control is idempotent and individually toggleable",
+        "Production-oriented: checks first, applies changes, and reports what it did"
+      ],
+      "description": "A professional, fully automated server hardening script built with a DRY function-library architecture — every hardening control idempotent and toggleable.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Server-Hardening-Toolkit"
+    },
+    {
+      "id": "server-hardening-toolkit-v3",
+      "title": "Server Hardening Toolkit V3",
+      "category": "sysadmin",
+      "tags": [
+        "Hardening",
+        "Security",
+        "Bash"
+      ],
+      "lang": "Shell",
+      "languages": [
+        "Shell",
+        "Bash"
+      ],
+      "status": "completed",
+      "icon": "bi bi-shield-lock-fill",
+      "stack": [
+        "Bash",
+        "DRY function-library architecture",
+        "Automated hardening profiles"
+      ],
+      "highlights": [
+        "Third generation of the automated server hardening toolkit",
+        "Same DRY function-library architecture, expanded control coverage",
+        "Professional report output for audit trails"
+      ],
+      "description": "V3 of the professional, fully automated server hardening script — a DRY function-library architecture with expanded hardening controls.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Server-Hardening-Toolkit-V3"
+    },
+    {
+      "id": "system-analysis-management-toolkit",
+      "title": "System Analysis & Management Toolkit",
+      "category": "sysadmin",
+      "tags": [
+        "Monitoring",
+        "Hardware",
+        "WMI"
+      ],
+      "lang": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "completed",
+      "icon": "bi bi-speedometer2",
+      "stack": [
+        "Python",
+        "Windows WMI",
+        "System monitoring",
+        "Remote management"
+      ],
+      "highlights": [
+        "System monitoring, hardware profiling and Windows WMI analysis in one toolkit",
+        "Remote system management capabilities",
+        "Cross-platform reporting for inventory and diagnostics"
+      ],
+      "description": "A Python toolkit featuring system monitoring, hardware profiling, Windows WMI analysis, and remote system management.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/System-Analysis-and-Management-Toolkit"
+    },
+    {
+      "id": "linux-user-permission-mgmt",
+      "title": "Linux User & Permission Management",
+      "category": "sysadmin",
+      "tags": [
+        "Users",
+        "Permissions",
+        "Administration"
+      ],
+      "lang": "Shell",
+      "languages": [
+        "Shell",
+        "Bash"
+      ],
+      "status": "completed",
+      "icon": "bi bi-person-gear",
+      "stack": [
+        "Bash",
+        "useradd/usermod/chmod ecosystem",
+        "Interactive CLI"
+      ],
+      "highlights": [
+        "Shell-based Linux administration CLI for users, groups, passwords and file permissions",
+        "Interactive and scriptable modes for batch administration",
+        "Safe guards around destructive permission operations"
+      ],
+      "description": "A shell-based Linux administration CLI for managing users, groups, passwords, and file permissions, with interactive and batch modes.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Linux-User-and-Permission-Management-System"
+    },
+    {
+      "id": "git-version-control-dsl",
+      "title": "Git Version Control Utilities with DSL",
+      "category": "sysadmin",
+      "tags": [
+        "Git",
+        "DSL",
+        "Developer Tools"
+      ],
+      "lang": "Python",
+      "languages": [
+        "Python",
+        "Bash",
+        "PowerShell"
+      ],
+      "status": "completed",
+      "icon": "bi bi-git",
+      "stack": [
+        "Python",
+        "Bash",
+        "PowerShell",
+        "Git",
+        "DSL scripting"
+      ],
+      "highlights": [
+        "The same set of Git helper utilities in three languages — Python, Bash and PowerShell",
+        "Pick the implementation that fits your environment; each folder is self-contained",
+        "A small DSL makes common Git workflows one command"
+      ],
+      "description": "Git helper utilities in three languages (Python, Bash, PowerShell) with a small DSL for common version-control workflows — each implementation self-contained.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Git-Version-Control-Utilities-with-DSL-Scripting"
+    },
+    {
+      "id": "insophinia-forage",
+      "title": "InsophiniaForage",
+      "category": "sysadmin",
+      "tags": [
+        "Desktop",
+        "PHP",
+        "Rust",
+        "Experimental"
+      ],
+      "lang": "Rust",
+      "languages": [
+        "Rust",
+        "PHP",
+        "JavaScript"
+      ],
+      "status": "completed",
+      "icon": "bi bi-box-seam",
+      "stack": [
+        "Rust (Tauri)",
+        "PHP",
+        "MySQL",
+        "Nginx",
+        "Desktop tooling"
+      ],
+      "highlights": [
+        "Experimental desktop dev tooling for PHP built with modern Rust-based desktop frameworks",
+        "Local development environment: MySQL, Nginx and localhost management",
+        "Explicitly marked as unaudited experimental work — a tooling exploration"
+      ],
+      "description": "An experimental, unfinished desktop project exploring modern dev tooling for PHP local development (Rust desktop shell, MySQL, Nginx).",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/InsophiniaForage"
+    },
+    {
+      "id": "cortex-cli-assistant",
+      "title": "Cortex CLI Assistant",
+      "category": "sysadmin",
+      "tags": [
+        "Assistant",
+        "Tasks",
+        "CLI"
+      ],
+      "lang": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "completed",
+      "icon": "bi bi-robot",
+      "stack": [
+        "Python",
+        "Standard library only",
+        "JSON storage",
+        "CLI"
+      ],
+      "highlights": [
+        "CLI personal assistant for tasks, reminders and daily advice",
+        "Rewritten from a voice-based prototype into a robust command-line tool",
+        "Zero third-party runtime dependencies — pure Python standard library"
+      ],
+      "description": "A CLI personal assistant for managing tasks, reminders and daily advice, rewritten from a voice prototype into a robust, dependency-free Python tool.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Cortex-CLI-Assistant"
+    },
+    {
+      "id": "sysguard",
+      "title": "SysGuard — Linux Security Audit & Account Intelligence",
+      "category": "sysadmin",
+      "tags": [
+        "Audit",
+        "Security",
+        "Async"
+      ],
+      "lang": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "completed",
+      "icon": "bi bi-shield-check",
+      "stack": [
+        "Python asyncio",
+        "Rich terminal UI",
+        "pytest + pytest-asyncio"
+      ],
+      "highlights": [
+        "Asynchronous Python CLI for Linux security auditing and account intelligence",
+        "Analyzes user accounts, password policies and privilege escalation paths",
+        "Tested with pytest + pytest-asyncio for reliable async coverage"
+      ],
+      "description": "An asynchronous Python CLI for Linux security auditing and account intelligence — user accounts, password policies and privilege analysis.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/SysGuard-Linux-Security-Audit-Account-Intelligence-CLI"
+    },
+    {
+      "id": "siem-log-analyzer",
+      "title": "SIEM Log Analyzer & Visualization Tool",
+      "category": "sysadmin",
+      "tags": [
+        "SIEM",
+        "Logs",
+        "Visualization"
+      ],
+      "lang": "Python",
+      "languages": [
+        "Python"
+      ],
+      "status": "completed",
+      "icon": "bi bi-clipboard-data",
+      "stack": [
+        "Python asyncio",
+        "aiofiles",
+        "Rich",
+        "PyYAML rule engine",
+        "Threat detection"
+      ],
+      "highlights": [
+        "Linux SIEM log analysis and visualization toolkit with asynchronous multi-format log parsing",
+        "Threat detection driven by human-readable YAML rules",
+        "Rich terminal dashboards, tables and panels for investigation workflows"
+      ],
+      "description": "A Python SIEM log analysis and visualization toolkit: asynchronous multi-format parsing, YAML-driven threat detection and Rich terminal dashboards.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/SIEM-Log-Analyzer-Visualization-Tool"
     },
     {
       "id": "log-analyzer",
@@ -25,88 +319,27 @@
       "tags": [
         "Logs",
         "Async",
-        "Monitoring"
+        "Multi-format"
       ],
       "lang": "Python",
-      "status": "completed",
-      "description": "A multi-format, async log analysis tool built as a production-depth portfolio project for parsing, filtering, and summarizing large log files.",
-      "source_code": "https://github.com/kavineksith/Log-Analyzer",
-      "live_preview": ""
-    },
-    {
-      "id": "siem-log-analyzer",
-      "title": "SIEM Log Analyzer & Visualization Tool",
-      "category": "sysadmin",
-      "tags": [
-        "SIEM",
-        "Security",
-        "Visualization"
+      "languages": [
+        "Python"
       ],
-      "lang": "Python",
       "status": "completed",
-      "description": "A log analyzer and visualization tool for security event monitoring, built to aggregate and surface security-relevant findings from log data.",
-      "source_code": "https://github.com/kavineksith/SIEM-Log-Analyzer-Visualization-Tool",
-      "live_preview": ""
-    },
-    {
-      "id": "system-analysis-management-toolkit",
-      "title": "System Analysis and Management Toolkit",
-      "category": "sysadmin",
-      "tags": [
-        "Hardware Profiling",
-        "WMI",
-        "Performance"
+      "icon": "bi bi-file-text",
+      "stack": [
+        "Python asyncio",
+        "LOG/TXT/CSV/JSON/JSONL/NDJSON/XLSX/SQL parsers",
+        "Correlation engine"
       ],
-      "lang": "Python",
-      "status": "completed",
-      "description": "A suite of four advanced Python projects for deep system analysis, hardware profiling, secure WMI management, and high-performance system utilities, built with memory optimization and parallel/async processing.",
-      "source_code": "https://github.com/kavineksith/System-Analysis-and-Management-Toolkit",
-      "live_preview": ""
-    },
-    {
-      "id": "linux-user-permission-mgmt",
-      "title": "Linux User & Permission Management System",
-      "category": "sysadmin",
-      "tags": [
-        "User Management",
-        "Bash",
-        "Bulk Operations"
+      "highlights": [
+        "Asynchronous Python log analysis across LOG, TXT, CSV, JSON, JSONL, NDJSON, XLSX and SQL files",
+        "Correlation features that join events across heterogeneous log sources",
+        "Command-line friendly output for pipelines and reports"
       ],
-      "lang": "Shell",
-      "status": "completed",
-      "description": "A production-grade, fully shell-based CLI tool (usermgr) for managing Linux users, groups, passwords, and file permissions, with parallel bulk operations, structured JSON-lines audit logging, and args-based and interactive modes.",
-      "source_code": "https://github.com/kavineksith/Linux-User-and-Permission-Management-System",
-      "live_preview": ""
-    },
-    {
-      "id": "sysguard",
-      "title": "SysGuard",
-      "category": "sysadmin",
-      "tags": [
-        "Security Audit",
-        "Linux",
-        "Risk Scoring"
-      ],
-      "lang": "Python",
-      "status": "completed",
-      "description": "An async Python CLI that audits Linux user accounts, passwords, sudoers rules, and filesystem permissions, producing structured, risk-ranked security findings with JSON/CSV/text export.",
-      "source_code": "https://github.com/kavineksith/SysGuard-Linux-Security-Audit-Account-Intelligence-CLI",
-      "live_preview": ""
-    },
-    {
-      "id": "server-hardening-toolkit",
-      "title": "Server Hardening Toolkit",
-      "category": "sysadmin",
-      "tags": [
-        "Hardening",
-        "Automation",
-        "Idempotent"
-      ],
-      "lang": "Shell",
-      "status": "completed",
-      "description": "A professional, fully automated server hardening script built with a DRY function-library architecture. Every module is independent, idempotent, and safe to re-run, with full dry-run support.",
-      "source_code": "https://github.com/kavineksith/Server-Hardening-Toolkit",
-      "live_preview": ""
+      "description": "An asynchronous Python log analysis tool supporting LOG, TXT, CSV, JSON, JSONL, NDJSON, XLSX and SQL files, with cross-source event correlation.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Log-Analyzer"
     }
   ]
 }

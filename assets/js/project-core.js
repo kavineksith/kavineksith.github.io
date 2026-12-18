@@ -39,10 +39,10 @@
   // Status model
   // -----------------------------
   const STATUS_META = {
-    ongoing:   { label: 'Ongoing',   icon: 'fa-solid fa-spinner',      chip: 'bg-blue-50 text-blue-700 ring-blue-200',         dot: 'bg-blue-500' },
-    pending:   { label: 'Pending',   icon: 'fa-regular fa-clock',      chip: 'bg-amber-50 text-amber-700 ring-amber-200',      dot: 'bg-amber-500' },
-    hold:      { label: 'On Hold',   icon: 'fa-solid fa-circle-pause', chip: 'bg-slate-100 text-slate-600 ring-slate-300',     dot: 'bg-slate-400' },
-    completed: { label: 'Completed', icon: 'fa-solid fa-circle-check', chip: 'bg-emerald-50 text-emerald-700 ring-emerald-200', dot: 'bg-emerald-500' }
+    ongoing:   { label: 'Ongoing',   icon: 'bi bi-arrow-repeat',      chip: 'bg-blue-50 text-blue-700 ring-blue-200',         dot: 'bg-blue-500' },
+    pending:   { label: 'Pending',   icon: 'bi bi-clock',      chip: 'bg-amber-50 text-amber-700 ring-amber-200',      dot: 'bg-amber-500' },
+    hold:      { label: 'On Hold',   icon: 'bi bi-pause-circle-fill', chip: 'bg-slate-100 text-slate-600 ring-slate-300',     dot: 'bg-slate-400' },
+    completed: { label: 'Completed', icon: 'bi bi-check-circle-fill', chip: 'bg-emerald-50 text-emerald-700 ring-emerald-200', dot: 'bg-emerald-500' }
   };
   const STATUS_ORDER = ['ongoing', 'pending', 'hold', 'completed'];
 

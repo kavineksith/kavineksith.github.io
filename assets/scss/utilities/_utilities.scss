@@ -1,0 +1,70 @@
+// =====================================================================
+// UTILITIES — small helper classes: skip link, screen-reader helpers,
+// fluid typography helpers
+// =====================================================================
+
+// ---------------------------------------------------------------------
+// Skip link — first focusable element on every page (WCAG 2.4.1)
+// ---------------------------------------------------------------------
+.skip-link {
+  position: absolute;
+  top: -3.5em; // hidden above the viewport until focused
+  left: 1em;
+  z-index: 100;
+  padding: 0.75em 1.5em;
+  background: var(--slate-900);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 0 0 $radius-md $radius-md;
+  text-decoration: none;
+  transition: top $transition-fast;
+
+  &:focus-visible {
+    top: 0;
+    outline: 0.1875em solid var(--brand-400);
+    outline-offset: -0.1875em;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Visually hidden but screen-reader accessible (aria helpers)
+// ---------------------------------------------------------------------
+.sr-only {
+  @include visually-hidden;
+}
+
+// ---------------------------------------------------------------------
+// Fluid type helpers — clamp() between em-based viewport bounds,
+// rem-based sizes. No px anywhere.
+// ---------------------------------------------------------------------
+.text-fluid-display {
+  // Hero-scale display text: 2.25rem → 4.5rem between 40em and 80em viewports
+  font-size: clamp(2.25rem, 1.4rem + 5.2vw, 4.5rem);
+}
+
+.text-fluid-h2 {
+  // Section headings: 1.875rem → 3rem
+  font-size: clamp(1.875rem, 1.35rem + 2.6vw, 3rem);
+}
+
+.text-fluid-body {
+  // Long-form lead paragraphs: 1rem → 1.25rem
+  font-size: clamp(1rem, 0.93rem + 0.4vw, 1.25rem);
+}
+
+// ---------------------------------------------------------------------
+// Minimum tap-target enforcement for icon-only controls (WCAG 2.5.8)
+// ---------------------------------------------------------------------
+.icon-btn {
+  min-width: 2.75em;
+  min-height: 2.75em;
+}
+
+// ---------------------------------------------------------------------
+// Decorative layers are invisible to assistive tech
+// ---------------------------------------------------------------------
+.decorative {
+  pointer-events: none;
+  user-select: none;
+}

@@ -10,19 +10,19 @@
       "id": "personal",
       "label": "Personal Projects",
       "file": "personal.json",
-      "count": 4
+      "count": 2
     },
     {
       "id": "templates",
       "label": "Personal Templates",
       "file": "templates.json",
-      "count": 3
+      "count": 2
     },
     {
       "id": "dummy",
       "label": "Dummy / Concept Projects",
       "file": "dummy.json",
-      "count": 5
+      "count": 10
     }
   ]
 }

@@ -1,0 +1,150 @@
+// =====================================================================
+// LAYOUT — page structure: header/navbar, hero, sections, footer
+// Uses vh/vw/dvh/dvw + em/rem units throughout.
+// =====================================================================
+
+// ---------------------------------------------------------------------
+// Navbar
+// ---------------------------------------------------------------------
+header.scrolled {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(0.625em);
+  -webkit-backdrop-filter: blur(0.625em);
+  border-bottom: 0.0625rem solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 0.625em 1em -2em rgba(15, 23, 42, 0.06);
+}
+
+header nav a {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.25em;
+    width: 0;
+    height: 0.0625rem;
+    background: var(--brand-500);
+    transition: width $transition-fast;
+  }
+
+  &:hover::after,
+  &.active::after {
+    width: 100%;
+  }
+
+  &:hover,
+  &.active {
+    color: var(--brand-600);
+  }
+}
+
+// ---------------------------------------------------------------------
+// Hero — dynamic background canvas + decorative grid
+// ---------------------------------------------------------------------
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(37, 99, 235, 0.06) 0.0625rem, transparent 0.0625rem),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.06) 0.0625rem, transparent 0.0625rem);
+  background-size: 2.5em 2.5em;
+  -webkit-mask-image: radial-gradient(
+    ellipse 80% 60% at 50% 0%,
+    #000 60%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 80% 60% at 50% 0%,
+    #000 60%,
+    transparent 100%
+  );
+}
+
+#dynamic-bg {
+  // Fixed full-viewport decorative layer — dvh/dvw on modern mobile
+  // browsers so the UI bar doesn't cut it off, vh/vw fallback.
+  height: 100vh;
+  height: 100dvh;
+  width: 100vw;
+  width: 100dvw;
+}
+
+#bg-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+// ---------------------------------------------------------------------
+// Hero blobs — decorative floating gradients (em-sized)
+// ---------------------------------------------------------------------
+@keyframes float-brand {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(1.875em, -3.125em) scale(1.1);
+  }
+  66% {
+    transform: translate(-1.25em, 1.25em) scale(0.95);
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes float-purple {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(-2.5em, 2.5em) scale(0.9);
+  }
+  66% {
+    transform: translate(1.25em, -1.25em) scale(1.05);
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+.hero-blob {
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+
+  &--brand {
+    animation-name: float-brand;
+  }
+
+  &--purple {
+    animation-name: float-purple;
+    animation-delay: 2s;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Scroll reveal — sections fade/slide in as they enter the viewport
+// ---------------------------------------------------------------------
+.reveal {
+  opacity: 0;
+  transform: translateY(1.5em);
+  transition:
+    opacity $transition-slow,
+    transform $transition-slow;
+
+  &.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// ---------------------------------------------------------------------
+// Main content offset for the fixed navbar on catalog pages
+// ---------------------------------------------------------------------
+.catalog-main {
+  padding-top: 8rem; // 128px at default font size — clears the fixed header
+  padding-bottom: 6rem;
+
+  @include respond-until(sm) {
+    padding-top: 7rem;
+  }
+}

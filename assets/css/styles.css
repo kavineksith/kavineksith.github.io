@@ -1,9 +1,3 @@
-@charset "UTF-8";
-/* =====================================================================
-   KAVIN EKSITH — PORTFOLIO SCSS
-   Light theme: bridges design system variables, soft-glass panels,
-   dynamic animations, and layout controls.
-   ===================================================================== */
 :root {
   --brand-50: #eff6ff;
   --brand-100: #dbeafe;
@@ -17,64 +11,26 @@
   --slate-50: #f8fafc;
   --slate-100: #f1f5f9;
   --slate-200: #e2e8f0;
+  --slate-500: #64748b;
   --slate-900: #0f172a;
+  --focus-ring: 0 0 0 0.1875em rgba(59, 130, 246, 0.45);
+  --font-body: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "DM Serif Display", ui-serif, Georgia, serif;
+  --font-logo: "Raleway", ui-sans-serif, system-ui, sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
+  font-size: 100%;
 }
 
 body {
   background-color: var(--slate-50);
   color: var(--slate-900);
-  font-family: "Sora", ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
 }
 
-/* Subtle grid pattern used behind the hero section */
-.bg-grid-pattern {
-  background-image: linear-gradient(to right, rgba(37, 99, 235, 0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(37, 99, 235, 0.06) 1px, transparent 1px);
-  background-size: 40px 40px;
-  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 60%, transparent 100%);
-  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 60%, transparent 100%);
-}
-
-/* Custom Scrollbar for Chrome, Safari, Edge */
-::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--slate-50);
-  border-radius: 8px;
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--slate-200);
-  border: 2px solid var(--slate-50);
-  border-radius: 8px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(37, 99, 235, 0.4);
-}
-
-/* Scrollbar for Firefox */
-* {
-  scrollbar-width: thin;
-  scrollbar-color: #cbd5e1 #f8fafc;
-}
-
-/* Text Gradient Utility */
-.text-gradient {
-  background-image: linear-gradient(90deg, var(--brand-500), var(--brand-600), var(--brand-800));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-/* Text selection — dark brand blue with white text (contrast ≈ 10:1), so
-   highlighted text stays readable on both light and dark surfaces. */
 ::selection {
   background: var(--brand-800);
   color: #fff;
@@ -87,9 +43,6 @@ body {
   text-shadow: none;
 }
 
-/* Gradient text is transparent, so it needs its own selection colours:
-   pale blue with dark text stays legible even where the engine ignores
-   -webkit-text-fill-color inside ::selection. */
 .text-gradient::selection,
 .text-gradient *::selection {
   background: var(--brand-100);
@@ -103,17 +56,60 @@ body {
   color: var(--brand-800);
 }
 
-/* Liquid Glass Panel — shared across cards, tabs, modals, mobile menu */
+::-webkit-scrollbar {
+  width: 0.625em;
+  height: 0.625em;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--slate-50);
+  border-radius: 0.5rem;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--slate-200);
+  border: 0.125em solid var(--slate-50);
+  border-radius: 0.5rem;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(37, 99, 235, 0.4);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f8fafc;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 0.1875em solid var(--brand-600);
+  outline-offset: 0.1875em;
+  border-radius: 0.5rem;
+}
+
 .glass-panel {
   position: relative;
   overflow: hidden;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.3));
-  backdrop-filter: blur(16px) saturate(180%);
-  -webkit-backdrop-filter: blur(16px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  box-shadow: 0 20px 40px -24px rgba(15, 23, 42, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(1em) saturate(180%);
+  -webkit-backdrop-filter: blur(1em) saturate(180%);
+  border: 0.0625rem solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 1.25em 2.5em -1.5em rgba(15, 23, 42, 0.14), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.85);
   transition: box-shadow 0.4s ease, border-color 0.4s ease, background 0.4s ease;
-  /* Glossy top-sheen highlight */
 }
 .glass-panel::before {
   content: "";
@@ -122,21 +118,134 @@ body {
   background: linear-gradient(to bottom, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 45%);
   pointer-events: none;
 }
-.glass-panel {
-  /* Keep panel content above the sheen overlay */
-}
 .glass-panel > * {
   position: relative;
   z-index: 1;
 }
 
-/* Navbar indicators and behaviors */
+.text-gradient {
+  background-image: linear-gradient(90deg, var(--brand-500), var(--brand-600), var(--brand-800));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-brand:focus-visible,
+.btn-ghost:focus-visible {
+  outline: 0.1875rem solid #2563eb;
+  outline-offset: 0.1875rem;
+  border-radius: 0.5rem;
+}
+
+.project-card-link {
+  transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+.project-card-link:hover {
+  transform: translateY(-0.5rem) scale(1.015);
+}
+.project-card-link:focus-visible {
+  outline: 0.1875em solid var(--brand-600);
+  outline-offset: 0.25rem;
+}
+
+.tech-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.25));
+  backdrop-filter: blur(0.875em) saturate(180%);
+  -webkit-backdrop-filter: blur(0.875em) saturate(180%);
+  border: 0.0625rem solid rgba(255, 255, 255, 0.7);
+  border-radius: 1.25rem;
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease, background 0.35s ease;
+  box-shadow: 0 0.5em 1.5em -0.5em rgba(15, 23, 42, 0.1), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.85);
+}
+.tech-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 55%);
+  pointer-events: none;
+}
+.tech-card img,
+.tech-card i {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.35s ease;
+}
+.tech-card:hover {
+  transform: translateY(-0.375em) scale(1.03);
+  border-color: rgba(59, 130, 246, 0.45);
+  background: linear-gradient(135deg, rgba(239, 246, 255, 0.85), rgba(255, 255, 255, 0.4));
+  box-shadow: 0 1em 2.5em -0.75em rgba(37, 99, 235, 0.35), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.9);
+}
+.tech-card:hover img,
+.tech-card:hover i {
+  transform: scale(1.15);
+}
+
+.modal-content-box {
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.modal-content-box.show {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+}
+
+.cred-tabs-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  --fade-left: 0em;
+  --fade-right: 0em;
+}
+.cred-tabs-scroll::-webkit-scrollbar {
+  display: none;
+}
+.cred-tabs-scroll > * {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.cred-tabs-scroll > :first-child {
+  margin-left: auto;
+}
+.cred-tabs-scroll > :last-child {
+  margin-right: auto;
+}
+.cred-tabs-scroll.is-dragging {
+  cursor: grabbing;
+}
+.cred-tabs-scroll.is-dragging > * {
+  pointer-events: none;
+}
+.cred-tabs-scroll.fade-left, .cred-tabs-scroll.fade-right {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-left), #000 calc(100% - var(--fade-right)), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-left), #000 calc(100% - var(--fade-right)), transparent 100%);
+}
+.cred-tabs-scroll.fade-left {
+  --fade-left: 2em;
+}
+.cred-tabs-scroll.fade-right {
+  --fade-right: 2em;
+}
+
 header.scrolled {
   background: rgba(255, 255, 255, 0.8);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
-  box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.06);
+  backdrop-filter: blur(0.625em);
+  -webkit-backdrop-filter: blur(0.625em);
+  border-bottom: 0.0625rem solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 0.625em 1em -2em rgba(15, 23, 42, 0.06);
 }
 
 header nav a {
@@ -146,9 +255,9 @@ header nav a::after {
   content: "";
   position: absolute;
   left: 0;
-  bottom: -4px;
+  bottom: -0.25em;
   width: 0;
-  height: 1px;
+  height: 0.0625rem;
   background: var(--brand-500);
   transition: width 0.25s ease;
 }
@@ -159,16 +268,34 @@ header nav a:hover, header nav a.active {
   color: var(--brand-600);
 }
 
-/* Floating Blob Keyframes */
+.bg-grid-pattern {
+  background-image: linear-gradient(to right, rgba(37, 99, 235, 0.06) 0.0625rem, transparent 0.0625rem), linear-gradient(to bottom, rgba(37, 99, 235, 0.06) 0.0625rem, transparent 0.0625rem);
+  background-size: 2.5em 2.5em;
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 60%, transparent 100%);
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 60%, transparent 100%);
+}
+
+#dynamic-bg {
+  height: 100vh;
+  height: 100dvh;
+  width: 100vw;
+  width: 100dvw;
+}
+
+#bg-canvas {
+  width: 100%;
+  height: 100%;
+}
+
 @keyframes float-brand {
   0% {
     transform: translate(0, 0) scale(1);
   }
   33% {
-    transform: translate(30px, -50px) scale(1.1);
+    transform: translate(1.875em, -3.125em) scale(1.1);
   }
   66% {
-    transform: translate(-20px, 20px) scale(0.95);
+    transform: translate(-1.25em, 1.25em) scale(0.95);
   }
   100% {
     transform: translate(0, 0) scale(1);
@@ -179,10 +306,10 @@ header nav a:hover, header nav a.active {
     transform: translate(0, 0) scale(1);
   }
   33% {
-    transform: translate(-40px, 40px) scale(0.9);
+    transform: translate(-2.5em, 2.5em) scale(0.9);
   }
   66% {
-    transform: translate(20px, -20px) scale(1.05);
+    transform: translate(1.25em, -1.25em) scale(1.05);
   }
   100% {
     transform: translate(0, 0) scale(1);
@@ -201,10 +328,9 @@ header nav a:hover, header nav a.active {
   animation-delay: 2s;
 }
 
-/* Scroll Reveal Animation Classes */
 .reveal {
   opacity: 0;
-  transform: translateY(24px);
+  transform: translateY(1.5em);
   transition: opacity 0.7s ease, transform 0.7s ease;
 }
 .reveal.is-visible {
@@ -212,131 +338,67 @@ header nav a:hover, header nav a.active {
   transform: translateY(0);
 }
 
-/* Project Cards */
-.project-card-link {
-  transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+.catalog-main {
+  padding-top: 8rem;
+  padding-bottom: 6rem;
 }
-.project-card-link:hover {
-  transform: translateY(-8px) scale(1.015);
-}
-
-.tech-card {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  aspect-ratio: 1;
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.25));
-  backdrop-filter: blur(14px) saturate(180%);
-  -webkit-backdrop-filter: blur(14px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  border-radius: 1.25rem;
-  cursor: pointer;
-  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease, background 0.35s ease;
-  box-shadow: 0 8px 24px -8px rgba(15, 23, 42, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.85);
-  /* Glossy top-sheen highlight, the signature "liquid glass" reflection */
-}
-.tech-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 55%);
-  pointer-events: none;
-}
-.tech-card img,
-.tech-card i {
-  position: relative;
-  z-index: 1;
-  transition: transform 0.35s ease;
-}
-.tech-card:hover {
-  transform: translateY(-6px) scale(1.03);
-  border-color: rgba(59, 130, 246, 0.45);
-  background: linear-gradient(135deg, rgba(239, 246, 255, 0.85), rgba(255, 255, 255, 0.4));
-  box-shadow: 0 16px 40px -12px rgba(37, 99, 235, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.9);
-}
-.tech-card:hover img,
-.tech-card:hover i {
-  transform: scale(1.15);
-}
-
-/* Modal Transition Overlay styles */
-.modal-content-box {
-  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.modal-content-box.show {
-  transform: scale(1) translateY(0);
-  opacity: 1;
-}
-
-/* Accessibility settings for prefers reduced motion */
-@media (prefers-reduced-motion: reduce) {
-  * {
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.001ms !important;
-    scroll-behavior: auto !important;
+@media (max-width: 39.99em) {
+  .catalog-main {
+    padding-top: 7rem;
   }
 }
-/* Credentials tab bar — single row that scrolls sideways (touch swipe or
-   mouse drag, see main.js). Scrollbar hidden; edge fades appear only when
-   there is more content in that direction. */
-.cred-tabs-scroll {
-  overflow-x: auto;
-  overflow-y: hidden;
-  overscroll-behavior-x: contain;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  cursor: grab;
-  user-select: none;
-  -webkit-user-select: none;
-  --fade-left: 0px;
-  --fade-right: 0px;
+
+.skip-link {
+  position: absolute;
+  top: -3.5em;
+  left: 1em;
+  z-index: 100;
+  padding: 0.75em 1.5em;
+  background: var(--slate-900);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 0 0 0.75rem 0.75rem;
+  text-decoration: none;
+  transition: top 0.25s ease;
+}
+.skip-link:focus-visible {
+  top: 0;
+  outline: 0.1875em solid var(--brand-400);
+  outline-offset: -0.1875em;
 }
 
-.cred-tabs-scroll::-webkit-scrollbar {
-  display: none;
-}
-
-.cred-tabs-scroll > * {
-  flex-shrink: 0;
+.sr-only {
+  position: absolute;
+  width: 0.0625rem;
+  height: 0.0625rem;
+  margin: -0.0625rem;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
   white-space: nowrap;
+  border: 0;
 }
 
-/* Auto margins centre the tabs when they fit, and fall back to a normal
-   left-aligned scroll when they overflow (justify-center would clip the
-   first tab). */
-.cred-tabs-scroll > :first-child {
-  margin-left: auto;
+.text-fluid-display {
+  font-size: clamp(2.25rem, 1.4rem + 5.2vw, 4.5rem);
 }
 
-.cred-tabs-scroll > :last-child {
-  margin-right: auto;
+.text-fluid-h2 {
+  font-size: clamp(1.875rem, 1.35rem + 2.6vw, 3rem);
 }
 
-.cred-tabs-scroll.is-dragging {
-  cursor: grabbing;
+.text-fluid-body {
+  font-size: clamp(1rem, 0.93rem + 0.4vw, 1.25rem);
 }
 
-.cred-tabs-scroll.is-dragging > * {
+.icon-btn {
+  min-width: 2.75em;
+  min-height: 2.75em;
+}
+
+.decorative {
   pointer-events: none;
+  user-select: none;
 }
-
-.cred-tabs-scroll.fade-left,
-.cred-tabs-scroll.fade-right {
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-left), #000 calc(100% - var(--fade-right)), transparent 100%);
-  mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-left), #000 calc(100% - var(--fade-right)), transparent 100%);
-}
-
-.cred-tabs-scroll.fade-left {
-  --fade-left: 2rem;
-}
-
-.cred-tabs-scroll.fade-right {
-  --fade-right: 2rem;
-}
-
-/*# sourceMappingURL=styles.css.map */

@@ -1,0 +1,263 @@
+{
+  "category": "frameworks",
+  "label": "Frameworks & Libraries",
+  "projects": [
+    {
+      "id": "ixmiqora-calc",
+      "title": "Ixmiqora Calc",
+      "category": "frameworks",
+      "tags": [
+        "Calculator",
+        "PWA",
+        "Offline-first"
+      ],
+      "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "SCSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-calculator",
+      "stack": [
+        "jQuery 3",
+        "TypeScript 5",
+        "Custom SASS",
+        "Bootstrap Icons",
+        "sql.js (SQLite/WASM)",
+        "animate.css",
+        "anime.js"
+      ],
+      "highlights": [
+        "Professional multi-mode calculation workspace rebuilt as a fully static, offline-vendored PWA",
+        "247 passing tests with zero-framework stack discipline (jQuery + custom SASS)",
+        "SQLite persistence in the browser via sql.js WebAssembly, no server required"
+      ],
+      "description": "A production-grade, multi-mode calculation workspace shipped as a fully static, offline-vendored PWA on a classic zero-framework stack.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/ixmiqora-calc"
+    },
+    {
+      "id": "ixmiqora-palette",
+      "title": "Ixmiqora Palette",
+      "category": "frameworks",
+      "tags": [
+        "Color System",
+        "WCAG",
+        "Offline-first"
+      ],
+      "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-palette",
+      "stack": [
+        "Vite",
+        "sql.js (SQLite/WASM)",
+        "SortableJS",
+        "html2canvas",
+        "PWA",
+        "WCAG-aware tooling"
+      ],
+      "highlights": [
+        "Offline-first color palette designer that runs entirely in the browser",
+        "SQLite-backed palette storage with WCAG contrast evaluation and keyboard-friendly UX",
+        "Air-gapped from first load — every runtime library vendored locally, installable as a PWA"
+      ],
+      "description": "A professional offline-first color palette designer: assemble, evaluate and export color systems entirely in your browser, WCAG-aware and PWA-installable.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/ixmiqora-palette"
+    },
+    {
+      "id": "nyxvirali-css-framework",
+      "title": "Nyxvirali CSS Framework",
+      "category": "frameworks",
+      "tags": [
+        "CSS Framework",
+        "Sass",
+        "Utilities"
+      ],
+      "lang": "SCSS",
+      "languages": [
+        "SCSS",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-braces",
+      "stack": [
+        "Sass/SCSS",
+        "clamp() fluid typography",
+        "em breakpoints",
+        "rem spacing",
+        "content-scanned utilities"
+      ],
+      "highlights": [
+        "Modular Sass-first framework combining responsive component styles with a configurable, content-scanned utility system",
+        "Fully fluid typography and spacing: clamp() font sizes, em breakpoints, rem spacing, user-font-respecting :root",
+        "Ships a comprehensive live demo and a full compliance documentation set (privacy, security, accessibility, licenses)"
+      ],
+      "description": "A modular Sass-first CSS framework with responsive component styles, a configurable content-scanned utility system and fully fluid, user-font-respecting typography.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/nyxvirali-css-framework"
+    },
+    {
+      "id": "nyxvirali-ui-framework",
+      "title": "Nyxvirali UI Framework",
+      "category": "frameworks",
+      "tags": [
+        "UI Framework",
+        "Design Tokens",
+        "Components"
+      ],
+      "lang": "SCSS",
+      "languages": [
+        "SCSS",
+        "CSS",
+        "JavaScript"
+      ],
+      "status": "completed",
+      "icon": "bi bi-grid-1x2",
+      "stack": [
+        "Sass/SCSS",
+        "Design tokens",
+        "Runtime themes",
+        "Responsive utilities",
+        "Reusable components"
+      ],
+      "highlights": [
+        "Modular Sass-first UI framework with configurable design tokens and runtime theming",
+        "Responsive utilities and a library of reusable, composable components",
+        "Lightweight and flexible — drop into any project without a build-chain lock-in"
+      ],
+      "description": "A modular Sass-first UI framework built around configurable design tokens, runtime themes, responsive utilities and reusable components.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/nyxvirali-ui-framework"
+    },
+    {
+      "id": "nyxvirali-design-framework",
+      "title": "Nyxvirali Design Framework",
+      "category": "frameworks",
+      "tags": [
+        "Design System",
+        "RTL",
+        "Components"
+      ],
+      "lang": "SCSS",
+      "languages": [
+        "SCSS",
+        "CSS",
+        "JavaScript"
+      ],
+      "status": "completed",
+      "icon": "bi bi-bezier2",
+      "stack": [
+        "Sass/SCSS",
+        "Broad component library",
+        "Utility API",
+        "Theme support",
+        "RTL-aware styles",
+        "Optional JavaScript"
+      ],
+      "highlights": [
+        "Sass-first UI framework with a broad component library and utility API",
+        "RTL-aware styles and multi-theme support out of the box",
+        "Optional JavaScript layer — progressive enhancement, never a hard dependency"
+      ],
+      "description": "An elegant, minimal, fast Sass-first UI framework: broad component library, utility API, theme support, RTL-aware styles and optional JavaScript enhancements.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/nyxvirali-design-framework"
+    },
+    {
+      "id": "jexnevexa-particles",
+      "title": "Jexnevexa Particles",
+      "category": "frameworks",
+      "tags": [
+        "Canvas",
+        "Particles",
+        "Zero-dependency"
+      ],
+      "lang": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "status": "completed",
+      "icon": "bi bi-stars",
+      "stack": [
+        "Vanilla JS (ESM + UMD)",
+        "2D Canvas API",
+        "Zero dependencies"
+      ],
+      "highlights": [
+        "Tiny dependency-free particle field for the 2D canvas, light on CPU, GPU and RAM",
+        "First-class custom particles: emoji, text glyphs, images, inline SVG, SVG paths and custom draw functions",
+        "Works as plain <script>, CommonJS, AMD or ESM import; sleeps when hidden and adapts count to device capability"
+      ],
+      "description": "A tiny, dependency-free canvas particle field with custom icons, symbols and draw functions — light on CPU, GPU and RAM, with UMD/ESM builds.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/jexnevexa-particles"
+    },
+    {
+      "id": "jexnevexa-motion",
+      "title": "Jexnevexa Motion",
+      "category": "frameworks",
+      "tags": [
+        "Particle Weather",
+        "Canvas",
+        "Wind Engine"
+      ],
+      "lang": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "status": "completed",
+      "icon": "bi bi-wind",
+      "stack": [
+        "Vanilla JS",
+        "2D Canvas",
+        "Wind-field simulation",
+        "Pooled particles",
+        "requestAnimationFrame"
+      ],
+      "highlights": [
+        "Wind-driven particle-weather engine: sakura petals, maple leaves, snow, fireflies — or anything drawable as SVG",
+        "Living wind field with noise-wandering direction, Poisson-timed gusts and pointer-breeze impulses",
+        "Zero dependencies, ~76 KB unminified, one shared rAF loop, pooled particles, adaptive quality, dev-only design editor"
+      ],
+      "description": "A wind-driven particle-weather engine for the web — seasonal particle scenes driven by a living wind field, zero dependencies, with a dev-only design editor.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/jexnevexa-motion"
+    },
+    {
+      "id": "ixmiqora-snow",
+      "title": "Ixmiqora Snow",
+      "category": "frameworks",
+      "tags": [
+        "Snow Effect",
+        "Canvas",
+        "Zero-dependency"
+      ],
+      "lang": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "status": "completed",
+      "icon": "bi bi-snow",
+      "stack": [
+        "Vanilla JS",
+        "2D Canvas",
+        "Zero dependencies"
+      ],
+      "highlights": [
+        "Lightweight zero-dependency canvas snow effect with low CPU, RAM and GPU use",
+        "Custom symbols, emoji, images and shapes with any direction or angle in degrees",
+        "Backwards-compatible default ('classic' direction) so v1 code works unchanged"
+      ],
+      "description": "A lightweight, zero-dependency canvas snow effect — custom symbols, emoji, images, shapes and any direction, with no extra options needed.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/ixmiqora-snow"
+    }
+  ]
+}

@@ -12,10 +12,27 @@
         "Tracker Prevention"
       ],
       "lang": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "JSON",
+        "HTML"
+      ],
       "status": "completed",
-      "description": "A high-performance, zero-telemetry privacy engine that combines aggressive ad-blocking with intelligent tracker prevention inside a single lightweight, hardened framework.",
-      "source_code": "https://github.com/kavineksith/shieldguard-extreme",
-      "live_preview": ""
+      "icon": "bi bi-shield-shaded",
+      "stack": [
+        "Web Extension APIs (Manifest)",
+        "declarativeNetRequest",
+        "125+ blocking rules",
+        "Zero telemetry"
+      ],
+      "highlights": [
+        "High-performance, zero-telemetry privacy engine for the modern web",
+        "125+ ad-network rules via declarativeNetRequest — YouTube ads, DoubleClick, programmatic exchanges and malvertising",
+        "Intelligent tracker prevention fusing uBlock Origin, AdGuard, Privacy Badger and Ghostery approaches in one hardened framework"
+      ],
+      "description": "A high-performance, zero-telemetry browser extension privacy engine that fuses aggressive ad-blocking with intelligent tracker prevention.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/shieldguard-extreme"
     }
   ]
 }

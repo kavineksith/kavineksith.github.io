@@ -1,34 +1,22 @@
 {
   "categories": [
     {
-      "id": "java-spring",
-      "label": "Java / Spring Boot",
-      "file": "java-spring.json",
-      "count": 4
-    },
-    {
-      "id": "testing-qa",
-      "label": "Testing & QA",
-      "file": "testing-qa.json",
-      "count": 4
+      "id": "frameworks",
+      "label": "Frameworks & Libraries",
+      "file": "frameworks.json",
+      "count": 8
     },
     {
       "id": "static-site",
       "label": "Static Sites",
       "file": "static-site.json",
-      "count": 2
+      "count": 5
     },
     {
       "id": "tutorials",
       "label": "Tutorials & Learning Resources",
       "file": "tutorials.json",
       "count": 3
-    },
-    {
-      "id": "misc",
-      "label": "Miscellaneous",
-      "file": "misc.json",
-      "count": 5
     }
   ]
 }

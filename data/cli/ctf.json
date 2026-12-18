@@ -1,0 +1,70 @@
+{
+  "category": "ctf",
+  "label": "CTF Challenges",
+  "projects": [
+    {
+      "id": "appsec-playground",
+      "title": "AppSec Playground",
+      "category": "ctf",
+      "tags": [
+        "AppSec",
+        "OWASP",
+        "Spring Boot"
+      ],
+      "lang": "Java",
+      "languages": [
+        "Java"
+      ],
+      "status": "completed",
+      "icon": "bi bi-bug",
+      "stack": [
+        "Spring Boot 3.3",
+        "Java 17",
+        "JWT + rotating refresh tokens",
+        "H2 / prod DB profiles",
+        "Maven",
+        "Self-signed TLS (8443)"
+      ],
+      "highlights": [
+        "Hardened Spring Boot 3 / Java 17 reference REST API for application-security practice",
+        "Working Auth flow: JWT access tokens with rotating refresh tokens",
+        "Each OWASP API Top-10 / OWASP Top-10 risk maps to a concrete, working control rather than a comment"
+      ],
+      "description": "A hardened Spring Boot 3 / Java 17 reference REST API demonstrating OWASP API Top-10 controls as working code — JWT auth with rotating refresh tokens and ownership-scoped resources.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/AppSec-Playground"
+    },
+    {
+      "id": "linuxlab",
+      "title": "LinuxLab — CTF-style Linux Lab",
+      "category": "ctf",
+      "tags": [
+        "Linux",
+        "CTF",
+        "Auto-graded"
+      ],
+      "lang": "Shell",
+      "languages": [
+        "Shell",
+        "Bash"
+      ],
+      "status": "completed",
+      "icon": "bi bi-terminal",
+      "stack": [
+        "Bash",
+        "43 auto-graded tasks",
+        "Podman/Docker container",
+        "GitHub Actions CI",
+        "LVM/systemd/AppArmor curriculum"
+      ],
+      "highlights": [
+        "43-task hands-on Linux curriculum with auto-graded exercises — from file permissions to LVM, systemd, AppArmor and containers",
+        "Automated 'lab check' grader with progressive hints and progress tracking",
+        "Usable as a container (Podman or Docker) or installed natively on Debian-based hosts; CI-graded on GitHub Actions"
+      ],
+      "description": "A hands-on Linux practice lab: 43 scenario tasks with an auto-graded checker, progressive hints and progress tracking, running in Podman/Docker or natively.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/linuxlab"
+    }
+  ]
+}

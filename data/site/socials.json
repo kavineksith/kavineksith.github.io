@@ -1,40 +1,40 @@
 {
-  "$comment": "Social links used by the 'Let's Connect' grid (all) and the shared footer (first 'footerLimit' entries). Icons are Font Awesome classes.",
+  "$comment": "Social links used by the 'Let's Connect' grid (all) and the shared footer (first 'footerLimit' entries). Icons are Bootstrap Icons classes (vendor/bootstrap-icons).",
   "footerLimit": 3,
   "socials": [
     {
       "platform": "LinkedIn",
-      "icon": "fa-brands fa-linkedin",
+      "icon": "bi bi-linkedin",
       "url": "https://linkedin.com/in/kavin-eksith"
     },
     {
       "platform": "GitHub",
-      "icon": "fa-brands fa-github",
+      "icon": "bi bi-github",
       "url": "https://github.com/kavineksith"
     },
     {
       "platform": "Portfolio",
-      "icon": "fa-solid fa-globe",
+      "icon": "bi bi-globe2",
       "url": "https://kavineksith.github.io"
     },
     {
       "platform": "Medium",
-      "icon": "fa-brands fa-medium",
+      "icon": "bi bi-medium",
       "url": "https://kavineksith.medium.com"
     },
     {
       "platform": "freeCodeCamp",
-      "icon": "fa-brands fa-free-code-camp",
+      "icon": "bi bi-bar-chart-steps",
       "url": "https://www.freecodecamp.org/kavin-eksith"
     },
     {
       "platform": "CodePen",
-      "icon": "fa-brands fa-codepen",
+      "icon": "bi bi-code-square",
       "url": "https://codepen.io/kavineksith"
     },
     {
       "platform": "Frontend Mentor",
-      "icon": "fa-solid fa-code",
+      "icon": "bi bi-code-slash",
       "url": "https://www.frontendmentor.io/profile/kavineksith"
     }
   ]

@@ -6,8 +6,8 @@
  *   {
  *     manifestUrl: '../data/<division>/manifest.json',
  *     categoryLabels: { catId: 'Label' },        // optional (manifest labels are used otherwise)
- *     categoryIcons:  { catId: 'fa-solid fa-x' }, // optional
- *     defaultIcon: 'fa-solid fa-diagram-project'
+ *     categoryIcons:  { catId: 'bi bi-x-lg' }, // optional
+ *     defaultIcon: 'bi bi-diagram-3-fill'
  *   }
  *
  * Optional per-project fields (see README): status, languages, icon, year,
@@ -21,7 +21,7 @@ $(function () {
   const MANIFEST_URL = CONFIG.manifestUrl;
   const CATEGORY_LABELS = CONFIG.categoryLabels || {};
   const CATEGORY_ICONS = CONFIG.categoryIcons || {};
-  const DEFAULT_ICON = CONFIG.defaultIcon || 'fa-solid fa-diagram-project';
+  const DEFAULT_ICON = CONFIG.defaultIcon || 'bi bi-diagram-3-fill';
 
   const SEARCH_MAX_LEN = 80;
   const SEARCH_SAFE_PATTERN = /^[a-zA-Z0-9\s\-_.+#/]*$/;
@@ -123,7 +123,8 @@ $(function () {
     const title = escapeHtml(project.title);
     const desc = escapeHtml(project.description);
     const categoryLabel = escapeHtml(labelizeCategory(project));
-    const icon = escapeHtml(project.icon || CATEGORY_ICONS[project.category] || DEFAULT_ICON);
+    const rawIcon = project.icon || CATEGORY_ICONS[project.category] || DEFAULT_ICON;
+    const icon = escapeHtml(window.mapIconClasses ? window.mapIconClasses(rawIcon) : rawIcon);
 
     const tagsHtml = project.tags.slice(0, 4).map(function (t) {
       return '<span class="px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 text-[11px] font-medium">' + escapeHtml(t) + '</span>';
@@ -134,12 +135,12 @@ $(function () {
     }).join('');
 
     const highlightsHtml = (Array.isArray(project.highlights) ? project.highlights : []).slice(0, 3).map(function (h) {
-      return '<li class="flex gap-2"><i class="fa-solid fa-check text-emerald-500 mt-0.5 text-[10px]"></i><span>' + escapeHtml(h) + '</span></li>';
+      return '<li class="flex gap-2"><i class="bi bi-check-lg text-emerald-500 mt-0.5 text-[10px]"></i><span>' + escapeHtml(h) + '</span></li>';
     }).join('');
 
     const metaParts = [];
-    if (project.year) metaParts.push('<i class="fa-regular fa-calendar mr-1"></i>' + escapeHtml(project.year));
-    if (project.role) metaParts.push('<i class="fa-regular fa-user mr-1"></i>' + escapeHtml(project.role));
+    if (project.year) metaParts.push('<i class="bi bi-calendar3 mr-1"></i>' + escapeHtml(project.year));
+    if (project.role) metaParts.push('<i class="bi bi-person mr-1"></i>' + escapeHtml(project.role));
     const metaHtml = metaParts.length
       ? '<p class="text-xs text-slate-500 mb-3 flex flex-wrap gap-x-4 gap-y-1">' + metaParts.map(function (m) { return '<span>' + m + '</span>'; }).join('') + '</p>'
       : '';
@@ -147,12 +148,12 @@ $(function () {
     const shownLangs = project.langs.slice(0, 3);
     const extraLangs = project.langs.length - shownLangs.length;
     const langHtml = shownLangs.length
-      ? '<i class="fa-solid fa-code text-slate-400 text-xs"></i>' +
+      ? '<i class="bi bi-code-slash text-slate-400 text-xs"></i>' +
         shownLangs.map(function (l) {
           return '<span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px] font-medium">' + escapeHtml(l) + '</span>';
         }).join('') +
         (extraLangs > 0 ? '<span class="text-[11px] text-slate-400">+' + extraLangs + '</span>' : '')
-      : '<span class="text-[11px] text-slate-400"><i class="fa-solid fa-code mr-1"></i>Language not specified</span>';
+      : '<span class="text-[11px] text-slate-400"><i class="bi bi-code-slash mr-1"></i>Language not specified</span>';
 
     const sourceUrl = sanitizeUrl(project.source_code);
     const previewUrl = sanitizeUrl(project.live_preview);
@@ -160,13 +161,13 @@ $(function () {
     let actionsHtml = '';
     const btn = 'flex-1 inline-flex items-center justify-center whitespace-nowrap px-3 py-2.5 rounded-xl text-xs font-semibold transition-colors ';
     if (previewUrl) {
-      actionsHtml += '<a href="' + previewUrl + '" target="_blank" rel="noopener noreferrer" class="' + btn + 'bg-brand-600 text-white hover:bg-brand-700"><i class="fa-solid fa-eye mr-1.5"></i>Live Preview</a>';
+      actionsHtml += '<a href="' + previewUrl + '" target="_blank" rel="noopener noreferrer" class="' + btn + 'bg-brand-600 text-white hover:bg-brand-700"><i class="bi bi-eye mr-1.5"></i>Live Preview</a>';
     }
     if (sourceUrl) {
-      actionsHtml += '<a href="' + sourceUrl + '" target="_blank" rel="noopener noreferrer" class="' + btn + 'border border-slate-200 text-slate-700 hover:border-brand-400 hover:text-brand-600"><i class="fa-brands fa-github mr-1.5"></i>Source Code</a>';
+      actionsHtml += '<a href="' + sourceUrl + '" target="_blank" rel="noopener noreferrer" class="' + btn + 'border border-slate-200 text-slate-700 hover:border-brand-400 hover:text-brand-600"><i class="bi bi-github mr-1.5"></i>Source Code</a>';
     }
     if (!actionsHtml) {
-      actionsHtml = '<span class="' + btn + 'bg-slate-50 text-slate-400"><i class="fa-solid fa-lock mr-1.5"></i>Not publicly available</span>';
+      actionsHtml = '<span class="' + btn + 'bg-slate-50 text-slate-400"><i class="bi bi-lock-fill mr-1.5"></i>Not publicly available</span>';
     }
 
     return (

@@ -3,34 +3,95 @@
   "label": "Networking",
   "projects": [
     {
+      "id": "netops-manager",
+      "title": "NetOps Manager",
+      "category": "networking",
+      "tags": [
+        "Network Ops",
+        "Diagnostics",
+        "Bash"
+      ],
+      "lang": "Shell",
+      "languages": [
+        "Shell",
+        "Bash"
+      ],
+      "status": "completed",
+      "icon": "bi bi-ethernet",
+      "stack": [
+        "Bash",
+        "ip/ping/traceroute/dig",
+        "TLS checks",
+        "Read-only firewall inspection"
+      ],
+      "highlights": [
+        "Single-file Bash utility for network operations: inspection, diagnostics, monitoring and reporting",
+        "Ping, traceroute, DNS lookups, TCP port checks (capped at 100 ports per run), bandwidth sampling and TLS expiry checks",
+        "Multi-host up/down monitor with a full text report; read-only firewall status (ufw, nft, iptables)"
+      ],
+      "description": "A single-file Bash utility for network operations — inspection, diagnostics, monitoring and reporting, with multi-host monitoring and TLS certificate checks.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/netops-manager"
+    },
+    {
       "id": "dns-lookup-tool",
       "title": "DNS Lookup & Reverse Resolution Tool",
       "category": "networking",
       "tags": [
         "DNS",
-        "Networking",
-        "CLI"
+        "Resolution",
+        "Python"
       ],
       "lang": "Python",
+      "languages": [
+        "Python"
+      ],
       "status": "completed",
-      "description": "A CLI tool for retrieving all default DNS records for a domain and performing reverse DNS resolution lookups, useful for diagnostics and reconnaissance.",
-      "source_code": "https://github.com/kavineksith/DNS-Lookup-and-Reverse-Resolution-Tool",
-      "live_preview": ""
+      "icon": "bi bi-signpost-split",
+      "stack": [
+        "Python",
+        "dnspython-style resolution",
+        "A/AAAA/MX/TXT/CNAME records",
+        "Reverse DNS"
+      ],
+      "highlights": [
+        "Robust, highly optimised Python CLI for resolving DNS records",
+        "A, AAAA, MX, TXT, CNAME and more, plus reverse resolution (PTR)",
+        "Clean tabular output designed for scripting and pipelines"
+      ],
+      "description": "A robust, highly optimised Python command-line utility for resolving DNS records (A, AAAA, MX, TXT and more) and reverse resolution.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/DNS-Lookup-and-Reverse-Resolution-Tool"
     },
     {
       "id": "network-analysis-security-toolkit",
-      "title": "Network Analysis and Security Toolkit",
+      "title": "Network Analysis & Security Toolkit",
       "category": "networking",
       "tags": [
-        "Networking",
         "Security",
-        "Port Scanning"
+        "Monitoring",
+        "Diagnostics"
       ],
       "lang": "Python",
+      "languages": [
+        "Python"
+      ],
       "status": "completed",
-      "description": "A comprehensive suite of network analysis and security tools providing real-time monitoring, port scanning, and network diagnostics capabilities.",
-      "source_code": "https://github.com/kavineksith/Network-Analysis-and-Security-Toolkit",
-      "live_preview": ""
+      "icon": "bi bi-shield-check",
+      "stack": [
+        "Python",
+        "Real-time connection monitoring",
+        "TCP/UDP/ICMP analysis",
+        "Network diagnostics"
+      ],
+      "highlights": [
+        "Real-time connection monitoring with network diagnostics",
+        "TCP/UDP/ICMP analysis for traffic insight",
+        "Security-focused views of what is listening and connecting"
+      ],
+      "description": "A Python network analysis and security toolkit featuring real-time connection monitoring, network diagnostics and TCP/UDP/ICMP analysis.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Network-Analysis-and-Security-Toolkit"
     },
     {
       "id": "network-calculator-suite",
@@ -39,30 +100,57 @@
       "tags": [
         "IPv4",
         "IPv6",
-        "Subnetting",
         "CIDR"
       ],
       "lang": "Python",
+      "languages": [
+        "Python"
+      ],
       "status": "completed",
-      "description": "A comprehensive collection of network calculation tools for IPv4 and IPv6 addressing, subnetting, and CIDR notation conversions.",
-      "source_code": "https://github.com/kavineksith/Network-Calculator-Suite",
-      "live_preview": ""
+      "icon": "bi bi-calculator-fill",
+      "stack": [
+        "Python",
+        "IPv4/IPv6 math",
+        "CIDR conversion",
+        "Subnet management"
+      ],
+      "highlights": [
+        "Python network calculation suite for IPv4 and IPv6",
+        "CIDR notation conversion, subnet calculation and subnet management",
+        "Covers allocation workflows, not just single-network math"
+      ],
+      "description": "A Python network calculation suite for IPv4 and IPv6 — CIDR notation conversion, subnet calculation and subnet management in one tool.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Network-Calculator-Suite"
     },
     {
       "id": "subnetting-calculator",
       "title": "Subnetting Calculator",
       "category": "networking",
       "tags": [
-        "IPv4",
-        "IPv6",
+        "Subnetting",
         "VLSM",
-        "Multiprocessing"
+        "IPv4/IPv6"
       ],
       "lang": "Python",
+      "languages": [
+        "Python"
+      ],
       "status": "completed",
-      "description": "A full-featured IPv4 and IPv6 subnetting calculator covering host counts, network counts, and VLSM, built with async/await, multiprocessing, and generators, backed by 167 unit tests.",
-      "source_code": "https://github.com/kavineksith/Subnetting-Calculator",
-      "live_preview": ""
+      "icon": "bi bi-diagram-3",
+      "stack": [
+        "Python",
+        "VLSM allocation",
+        "IPv4/IPv6 subnetting math"
+      ],
+      "highlights": [
+        "IPv4 and IPv6 subnetting calculator",
+        "Subnet allocation by host count, network count and VLSM",
+        "Fast, dependency-free subnet math for study and work"
+      ],
+      "description": "A Python-based IPv4 and IPv6 subnetting calculator supporting subnet allocation by host count, network count and VLSM.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Subnetting-Calculator"
     }
   ]
 }

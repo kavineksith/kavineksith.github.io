@@ -3,46 +3,74 @@
   "label": "Personal Templates",
   "projects": [
     {
-      "id": "project-report-template",
-      "title": "Project Report Template",
+      "id": "personal-portfolio-v2",
+      "title": "Personal Portfolio Template V2",
       "category": "templates",
       "tags": [
         "Template",
-        "Documentation"
+        "Portfolio",
+        "Multi-page"
       ],
       "lang": "HTML/CSS",
+      "languages": [
+        "HTML",
+        "SCSS",
+        "JavaScript"
+      ],
       "status": "completed",
-      "description": "A professional template for software engineering project reports.",
-      "live_preview": "https://kavineksith.github.io/Software-Project-Report-Template/",
-      "source_code": "https://github.com/kavineksith/Software-Project-Report-Template"
+      "icon": "bi bi-person-vcard",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "SCSS",
+        "JavaScript",
+        "Font Awesome 6",
+        "Poppins",
+        "Roboto Mono"
+      ],
+      "highlights": [
+        "Multi-page personal portfolio template with hero, about, projects and contact pages",
+        "SCSS source with variables and partials for easy re-theming",
+        "Accessibility pass added: skip links, alt text and focus states"
+      ],
+      "description": "A multi-page personal portfolio website template — reusable, SCSS-driven and ready to deploy as a static site.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/personal-portfolio-v2/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/projects/personal-portfolio-v2"
     },
     {
-      "id": "portfolio-template-v2",
-      "title": "Portfolio Template V2",
+      "id": "software-project-report",
+      "title": "Software Project Report Template",
       "category": "templates",
       "tags": [
-        "Portfolio",
-        "Template"
+        "Template",
+        "Documentation",
+        "Report"
       ],
       "lang": "HTML/CSS",
-      "status": "completed",
-      "description": "The second version of my free personal portfolio website template.",
-      "live_preview": "https://kavineksith.github.io/Free-Personal-Portfolio-Website-Template-V2/",
-      "source_code": "https://github.com/kavineksith/Free-Personal-Portfolio-Website-Template-V2"
-    },
-    {
-      "id": "personal-portfolio-template",
-      "title": "Personal Portfolio Template",
-      "category": "templates",
-      "tags": [
-        "Portfolio",
-        "Template"
+      "languages": [
+        "HTML",
+        "SCSS",
+        "JavaScript"
       ],
-      "lang": "HTML/CSS",
       "status": "completed",
-      "description": "A clean and modern website template for personal portfolios.",
-      "live_preview": "https://kavineksith.github.io/Free-Personal-Portfolio-Website-Template/",
-      "source_code": "https://github.com/kavineksith/Free-Personal-Portfolio-Website-Template"
+      "icon": "bi bi-file-earmark-text",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "SCSS",
+        "JavaScript",
+        "Font Awesome 6",
+        "Splide 4",
+        "Inter"
+      ],
+      "highlights": [
+        "Print-ready software project report template with structured documentation sections",
+        "Splide 4 carousel for screenshots and figure galleries",
+        "SCSS styling with self-hosted images and normalised CDN links"
+      ],
+      "description": "A software project report template — structured, printable documentation pages for academic and professional project reports.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/software-project-report/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/projects/software-project-report"
     }
   ]
 }

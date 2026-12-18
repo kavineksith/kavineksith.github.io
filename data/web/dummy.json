@@ -3,75 +3,346 @@
   "label": "Dummy / Concept Projects",
   "projects": [
     {
+      "id": "apex-prime-fitness",
+      "title": "Apex Prime Fitness",
+      "category": "dummy",
+      "tags": [
+        "Fitness",
+        "Landing Page",
+        "Concept"
+      ],
+      "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-activity",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "Lucide React"
+      ],
+      "highlights": [
+        "High-energy fitness landing page with animated hero sections and scroll-driven reveals",
+        "Framer Motion choreography for section transitions and interactive elements",
+        "Built as a fully responsive single-page concept with Tailwind CSS v4 utility styling"
+      ],
+      "description": "A concept fitness landing page with bold hero sections, class schedules, trainer profiles and membership CTAs, animated with Framer Motion.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/apex-prime-fitness/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/sources/apex-prime-fitness"
+    },
+    {
+      "id": "freelance-developer-landing",
+      "title": "Freelance Developer Landing",
+      "category": "dummy",
+      "tags": [
+        "Freelance",
+        "Landing Page",
+        "Concept"
+      ],
+      "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-person-workspace",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "Lucide React",
+        "ESLint"
+      ],
+      "highlights": [
+        "Personal-brand landing page for freelance developer services with portfolio and contact CTAs",
+        "Animated service cards and testimonial sections built with Framer Motion",
+        "ESLint-hyphenated React Hooks rules enforced in the build pipeline"
+      ],
+      "description": "A concept landing page for freelance developer services — service highlights, process, portfolio previews and contact sections in a single responsive page.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/freelance-developer-landing/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/sources/freelance-developer-landing"
+    },
+    {
+      "id": "ink-rose-tattoo-studio",
+      "title": "Ink & Rose Tattoo Studio",
+      "category": "dummy",
+      "tags": [
+        "Tattoo Studio",
+        "Landing Page",
+        "Concept"
+      ],
+      "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-brush",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Lucide React",
+        "Playfair Display",
+        "Lato"
+      ],
+      "highlights": [
+        "Premium tattoo studio landing page with artist galleries, aftercare guides and booking CTA",
+        "Editorial typography pairing (Playfair Display + Lato) for a boutique feel",
+        "Fully responsive gallery layouts with lazy-loaded artwork imagery"
+      ],
+      "description": "A boutique tattoo studio concept site — artist portfolios, studio story, aftercare guidance and booking prompts wrapped in an elegant dark editorial design.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/ink-rose-tattoo-studio/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/sources/ink-rose-tattoo-studio"
+    },
+    {
+      "id": "lumiere-grand-hotel",
+      "title": "Lumière Grand Hotel",
+      "category": "dummy",
+      "tags": [
+        "Hospitality",
+        "Landing Page",
+        "Concept"
+      ],
+      "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-building",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Lucide React",
+        "Cormorant Garamond",
+        "Montserrat"
+      ],
+      "highlights": [
+        "Luxury hotel landing page with room suites, dining, spa and reservation sections",
+        "Cormorant Garamond + Montserrat typography for a classic hospitality identity",
+        "Vite 6 build with TypeScript strict mode and relative asset paths for Pages hosting"
+      ],
+      "description": "A grand-hotel concept landing page presenting suites, dining, spa experiences and reservations in a refined, image-led layout.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/lumiere-grand-hotel/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/sources/lumiere-grand-hotel"
+    },
+    {
+      "id": "lumiere-saveur",
+      "title": "Lumière & Saveur",
+      "category": "dummy",
+      "tags": [
+        "Restaurant",
+        "Landing Page",
+        "Concept"
+      ],
+      "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-cup-hot",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "Lucide React",
+        "Playfair Display"
+      ],
+      "highlights": [
+        "Fine-dining restaurant concept with tasting menus, chef story and reservation flow",
+        "Framer Motion course-by-course menu reveals and hover interactions",
+        "Editorial Playfair Display typography with elegant whitespace rhythm"
+      ],
+      "description": "A fine-dining restaurant concept site — tasting menus, chef profiles, gallery and reservations presented with cinematic motion design.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/lumiere-saveur/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/sources/lumiere-saveur"
+    },
+    {
       "id": "lumina-luxe-spa",
       "title": "Lumina Luxe Spa",
       "category": "dummy",
       "tags": [
+        "Spa & Wellness",
         "Landing Page",
-        "Spa",
         "Concept"
       ],
       "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "CSS"
+      ],
       "status": "completed",
-      "description": "A premium spa landing page concept with a focus on luxury and relaxation.",
-      "live_preview": "https://lumina-luxe-spa-landing-page.netlify.app/",
-      "source_code": "https://github.com/kavineksith/lumina-luxe-spa-landing-page-template"
+      "icon": "bi bi-flower1",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Lucide React",
+        "Cormorant Garamond",
+        "Outfit"
+      ],
+      "highlights": [
+        "Serene spa & wellness landing page with treatment menus and therapist profiles",
+        "Cormorant Garamond + Outfit typography pairing for a calm, luxurious identity",
+        "Responsive treatment galleries and booking call-to-actions"
+      ],
+      "description": "A luxury spa concept landing page — treatment rituals, wellness packages, gallery and booking prompts in a soft, serene visual language.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/lumina-luxe-spa/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/sources/lumina-luxe-spa"
     },
     {
-      "id": "ink-rose-tattoo-studio",
-      "title": "Ink Rose Tattoo Studio",
+      "id": "pulse-pads-studio",
+      "title": "Pulse Pads Studio",
       "category": "dummy",
       "tags": [
-        "Landing Page",
-        "Tattoo Studio"
+        "Music Studio",
+        "Web Audio",
+        "Concept"
       ],
       "lang": "TypeScript",
-      "status": "completed",
-      "description": "Bespoke tattoo studio showcase with a modern, feminine aesthetic.",
-      "live_preview": "https://ink-rose-tattoo-studio.netlify.app/",
-      "source_code": "https://github.com/kavineksith/ink-rose-premium-tattoo-studio-landing-page-template"
-    },
-    {
-      "id": "developer-services-page",
-      "title": "Developer Services Page",
-      "category": "dummy",
-      "tags": [
-        "Landing Page",
-        "IT Services"
+      "languages": [
+        "TypeScript",
+        "CSS"
       ],
-      "lang": "TypeScript",
       "status": "completed",
-      "description": "Professional landing page for IT services and digital solutions.",
-      "live_preview": "https://freelance-developer-landing-page.netlify.app/",
-      "source_code": "https://github.com/kavineksith/freelance-developer-landing-page"
+      "icon": "bi bi-music-note-beamed",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "Web Audio API",
+        "Lucide React"
+      ],
+      "highlights": [
+        "Interactive drum-pad studio that synthesises beats in the browser with the Web Audio API",
+        "Framer Motion pad animations and real-time visual feedback while playing",
+        "Custom esbuild + tsx build pipeline with autoprefixer"
+      ],
+      "description": "A concept music studio with playable drum pads, beat sequencer vibes and Web Audio synthesis — an interactive audio playground in the browser.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/pulse-pads-studio/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/sources/pulse-pads-studio"
     },
     {
       "id": "vibeflow-music-app",
       "title": "VibeFlow Music App",
       "category": "dummy",
       "tags": [
-        "Music Player",
-        "UI/UX"
+        "Music Streaming",
+        "UI Concept",
+        "Concept"
       ],
       "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "CSS"
+      ],
       "status": "completed",
-      "description": "Modern music player interface with a focus on flow and user experience.",
-      "live_preview": "https://vibeflow-music-app.netlify.app/",
-      "source_code": "https://github.com/kavineksith/vibeflow-music-app-landing-page-template"
+      "icon": "bi bi-vinyl",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Lucide React",
+        "Outfit"
+      ],
+      "highlights": [
+        "Music-streaming app UI concept with playlists, discover feed and mini player",
+        "Responsive player layouts with hover-reveal track actions",
+        "Outfit-based type system tuned for dark UI surfaces"
+      ],
+      "description": "A music-streaming interface concept — playlists, discovery feeds and a persistent mini-player wrapped in a dark, immersive UI.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/vibeflow-music-app/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/sources/vibeflow-music-app"
     },
     {
-      "id": "digitalcraft-landing-page",
-      "title": "DigitalCraft Landing Page",
+      "id": "virtual-vesak-celebration",
+      "title": "Virtual Vesak Celebration",
       "category": "dummy",
       "tags": [
-        "Landing Page",
-        "Automation"
+        "Festival",
+        "Cultural",
+        "Concept"
+      ],
+      "lang": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-lightbulb",
+      "stack": [
+        "React 19",
+        "Vite 6",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Motion",
+        "Lenis",
+        "DOMPurify",
+        "Express",
+        "Helmet",
+        "express-rate-limit"
+      ],
+      "highlights": [
+        "Cultural Vesak festival experience with lantern galleries and animated celebration scenes",
+        "Lenis smooth scrolling + Motion animations for a cinematic narrative flow",
+        "Hardened Express server layer with Helmet, rate limiting and DOMPurify sanitisation"
+      ],
+      "description": "An interactive Vesak celebration concept — floating lanterns, festival story sections and smooth-scroll storytelling for Sri Lanka's most visual festival.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/virtual-vesak-celebration/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/sources/virtual-vesak-celebration"
+    },
+    {
+      "id": "digitalcraft-solutions",
+      "title": "DigitalCraft Solutions",
+      "category": "dummy",
+      "tags": [
+        "Agency",
+        "Static Site",
+        "Concept"
       ],
       "lang": "HTML/CSS/JS",
+      "languages": [
+        "HTML",
+        "SCSS",
+        "JavaScript"
+      ],
       "status": "completed",
-      "description": "A landing page concept for automated data processing services.",
-      "live_preview": "https://kavineksith.github.io/DigitalCraft-Solutions-Landing-Page-Dummy-Project/",
-      "source_code": "https://github.com/kavineksith/DigitalCraft-Solutions-Landing-Page-Dummy-Project"
+      "icon": "bi bi-layers",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "SCSS",
+        "JavaScript",
+        "Font Awesome 6",
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "highlights": [
+        "Digital agency landing page concept rebuilt as a SCSS-powered static site",
+        "Service, portfolio and contact sections in a clean corporate layout",
+        "Self-hosted assets with normalised CDN links and accessibility fixes"
+      ],
+      "description": "A digital-agency concept site — services, work showcase and contact sections built as a fast static HTML/CSS/SCSS page.",
+      "live_preview": "https://kavineksith.github.io/portfolio-showcase/projects/digitalcraft-solutions/",
+      "source_code": "https://github.com/kavineksith/portfolio-showcase/tree/main/projects/digitalcraft-solutions"
     }
   ]
 }

@@ -4,10 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <script>
+      /* SPA-fallback rescue: some hosts/dev servers (Vercel rewrites, `serve -s`,
+       * VS Code previews) answer MISSING files with index.html while keeping the
+       * requested URL. That shows this homepage under a wrong path (e.g.
+       * /pages/projects.html). A real subpage would have been served directly,
+       * so if a specific non-index .html URL is showing this document, the file
+       * does not exist at that address — send the visitor to the site root. */
+      (function () {
+        var p = window.location.pathname;
+        if (/\.html$/i.test(p) && !/(^|\/)index\.html$/i.test(p)) {
+          window.location.replace('/');
+        }
+      })();
+    </script>
+
     <!-- Security Headers (HTTP-equivalent via meta tags) -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://code.jquery.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://cdn.tailwindcss.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com; object-src 'none'; frame-ancestors 'none';"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://api.github.com; object-src 'none'; frame-ancestors 'none';"
     />
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <meta http-equiv="X-Frame-Options" content="DENY" />
@@ -104,7 +119,7 @@
       rel="icon"
       type="image/png"
       sizes="512x512"
-      href="images/favicon-512x512.png"
+      href="images/android-chrome-512x512.png"
     />
 
     <!-- Square social image (see seo-and-repo-notes.md Prompt 2), used as a fallback for
@@ -113,55 +128,15 @@
       name="twitter:image:alt"
       content="Kavin Eksith — Full-Stack Developer, Cybersecurity & Automation Expert"
     />
-
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              brand: {
-                50: "#EFF6FF",
-                100: "#DBEAFE",
-                200: "#BFDBFE",
-                300: "#93C5FD",
-                400: "#60A5FA",
-                500: "#3B82F6",
-                600: "#2563EB",
-                700: "#1D4ED8",
-                800: "#1E3A8A",
-              },
-            },
-            fontFamily: {
-              sans: ["Sora", "ui-sans-serif", "system-ui", "sans-serif"],
-              serif: ["DM Serif Display", "ui-serif", "Georgia", "serif"],
-              logo: ["Raleway", "ui-sans-serif", "system-ui", "sans-serif"],
-            },
-          },
-        },
-      };
-    </script>
+    <!-- Tailwind CSS (static CLI build from tailwind.config.js) -->
+    <link rel="stylesheet" href="assets/css/tailwind.css" />
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&family=Raleway:wght@300;400;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Devicons -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/devicon.min.css"
-    />
-
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    />
+    <!-- Self-hosted Google Fonts (Sora, DM Serif Display, Raleway) -->
+    <link rel="preload" href="vendor/fonts/Sora-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="vendor/fonts/fonts.css" />
+    <!-- Bootstrap Icons (self-hosted) -->
+    <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css" />
 
     <!-- Custom Compiled Styles -->
     <link rel="stylesheet" href="assets/css/styles.css" />
@@ -192,13 +167,15 @@
   <body
     class="font-sans antialiased bg-slate-50 text-slate-900 min-h-screen relative overflow-x-hidden"
   >
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <!-- DYNAMIC BACKGROUND -->
     <div
       id="dynamic-bg"
       class="fixed inset-0 z-0 pointer-events-none transition-colors duration-1000"
     >
       <canvas
-        id="bg-canvas"
+        id="bg-canvas" aria-hidden="true"
         class="absolute inset-0 w-full h-full opacity-70"
       ></canvas>
     </div>
@@ -274,16 +251,16 @@
               rel="noopener noreferrer"
               class="px-4 lg:px-5 xl:px-6 py-2.5 rounded-full bg-slate-900 text-white hover:bg-slate-800 transition-all font-medium text-sm tracking-wide no-underline flex items-center gap-2 whitespace-nowrap"
             >
-              <i class="fa-solid fa-phone text-xs"></i>
+              <i class="bi bi-telephone text-xs"></i>
               <span class="hidden xl:inline">Get in Touch</span>
             </a>
           </nav>
 
           <button
-            id="navToggle"
+            id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle navigation"
             class="lg:hidden text-slate-900 hover:text-brand-600 transition-colors"
           >
-            <i class="fa-solid fa-bars text-2xl"></i>
+            <i class="bi bi-list text-2xl"></i>
           </button>
         </div>
 
@@ -331,7 +308,7 @@
                 rel="noopener noreferrer"
                 class="flex items-center gap-3 text-slate-600 hover:text-brand-600"
               >
-                <i class="fa-solid fa-briefcase text-lg"></i> LinkedIn
+                <i class="bi bi-briefcase text-lg"></i> LinkedIn
               </a>
               <a
                 href="https://github.com/kavineksith"
@@ -339,7 +316,7 @@
                 rel="noopener noreferrer"
                 class="flex items-center gap-3 text-slate-600 hover:text-brand-600"
               >
-                <i class="fa-brands fa-github text-lg"></i> GitHub
+                <i class="bi bi-github text-lg"></i> GitHub
               </a>
             </div>
           </div>
@@ -347,7 +324,7 @@
       </header>
 
       <!-- MAIN SECTION CONTAINER -->
-      <main>
+      <main id="main-content">
         <!-- HERO -->
         <section
           id="hero"
@@ -370,7 +347,7 @@
               <div
                 class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel mb-8 border border-brand-500/30 text-brand-600 text-sm font-medium tracking-wide"
               >
-                <i class="fa-solid fa-wand-magic-sparkles text-brand-500"></i>
+                <i class="bi bi-stars text-brand-500"></i>
                 <span
                   >Full-Stack Developer, Cybersecurity &amp; Automation
                   Expert</span
@@ -400,7 +377,7 @@
                   href="#projects"
                   class="px-6 py-3 sm:px-8 sm:py-4 rounded-full bg-gradient-to-r from-brand-500 via-brand-600 to-brand-700 text-white font-semibold tracking-wide flex items-center gap-2 shadow-[0_0_30px_rgba(37,99,235,0.3)] hover:shadow-[0_0_40px_rgba(37,99,235,0.5)] transition-shadow w-full sm:w-auto justify-center btn-brand"
                 >
-                  View My Work <i class="fa-solid fa-arrow-right"></i>
+                  View My Work <i class="bi bi-arrow-right"></i>
                 </a>
                 <a
                   href="#contact-form-section"
@@ -506,7 +483,7 @@
                 <div class="glass-panel rounded-3xl p-6 md:p-8">
                   <div class="flex items-center gap-3 mb-5">
                     <div class="w-10 h-10 rounded-full bg-brand-500/10 flex items-center justify-center text-brand-600">
-                      <i class="fa-solid fa-bolt"></i>
+                      <i class="bi bi-lightning-charge-fill"></i>
                     </div>
                     <h4 class="text-xl font-serif font-bold text-slate-900">Core Strengths</h4>
                   </div>
@@ -519,7 +496,7 @@
                   class="group relative overflow-hidden rounded-3xl p-8 flex-1 min-h-[12rem] flex flex-col justify-end gap-4 text-white bg-gradient-to-br from-brand-600 via-brand-700 to-brand-800 shadow-[0_20px_45px_-20px_rgba(37,99,235,0.6)]"
                 >
                   <div class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
-                  <i class="fa-solid fa-shield-halved absolute top-6 right-6 text-6xl text-white/15 group-hover:text-white/25 group-hover:scale-110 transition-all duration-500 pointer-events-none"></i>
+                  <i class="bi bi-shield-lock absolute top-6 right-6 text-6xl text-white/15 group-hover:text-white/25 group-hover:scale-110 transition-all duration-500 pointer-events-none"></i>
                   <div class="relative">
                     <p class="text-xs uppercase tracking-widest text-brand-200 mb-2">Let&rsquo;s work together</p>
                     <h4 class="text-2xl font-serif font-bold leading-snug">Have a project or role in mind?</h4>
@@ -527,7 +504,7 @@
                   </div>
                   <span class="relative inline-flex items-center gap-2 text-sm font-semibold">
                     Get in touch
-                    <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    <i class="bi bi-arrow-right group-hover:translate-x-1 transition-transform"></i>
                   </span>
                 </a>
               </aside>
@@ -540,7 +517,7 @@
                     <div
                       class="w-10 h-10 rounded-full bg-brand-500/10 flex items-center justify-center text-brand-600"
                     >
-                      <i class="fa-solid fa-laptop-code"></i>
+                      <i class="bi bi-code-square"></i>
                     </div>
                     <h4 class="text-xl font-serif font-bold text-slate-900">
                       Technical Skills &amp; Capabilities
@@ -558,7 +535,7 @@
                     <div
                       class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600"
                     >
-                      <i class="fa-solid fa-briefcase"></i>
+                      <i class="bi bi-briefcase"></i>
                     </div>
                     <h4 class="text-xl font-serif font-bold text-slate-900">
                       Professional Experience
@@ -698,7 +675,7 @@
               >
                 View All Projects
                 <i
-                  class="fa-solid fa-arrow-up-right-from-square group-hover:translate-x-1 transition-transform text-sm"
+                  class="bi bi-box-arrow-up-right group-hover:translate-x-1 transition-transform text-sm"
                 ></i>
               </a>
             </div>
@@ -734,7 +711,7 @@
               No projects with this status yet.
             </p>
             <p id="home-projects-error" class="hidden text-center text-slate-500 py-12">
-              <i class="fa-solid fa-triangle-exclamation text-amber-400 mr-2"></i>
+              <i class="bi bi-exclamation-triangle-fill text-amber-400 mr-2"></i>
               Couldn't load projects right now. Please try again shortly.
             </p>
 
@@ -757,7 +734,7 @@
                 href="pages/projects.html"
                 class="shrink-0 px-6 py-3 rounded-full bg-slate-900 text-white hover:bg-slate-800 transition-all font-medium text-sm tracking-wide no-underline flex items-center gap-2"
               >
-                Browse All Projects <i class="fa-solid fa-arrow-right"></i>
+                Browse All Projects <i class="bi bi-arrow-right"></i>
               </a>
             </div>
           </div>
@@ -817,7 +794,7 @@
                   <div
                     class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600"
                   >
-                    <i class="fa-solid fa-user-graduate"></i>
+                    <i class="bi bi-mortarboard-fill"></i>
                   </div>
                   <h4 class="text-xl font-serif font-bold text-slate-900">
                     Academic History
@@ -836,7 +813,7 @@
                     <div
                       class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600"
                     >
-                      <i class="fa-solid fa-language"></i>
+                      <i class="bi bi-translate"></i>
                     </div>
                     <h4 class="text-xl font-serif font-bold text-slate-900">
                       Languages
@@ -890,16 +867,16 @@
 
       <!-- SCROLL TO TOP -->
       <button
-        id="scrollToTop"
+        id="scrollToTop" type="button"
         class="fixed bottom-6 right-6 md:bottom-10 md:right-10 z-40 w-14 h-14 bg-gradient-to-br from-brand-400 via-brand-500 to-brand-700 text-white rounded-full shadow-xl shadow-brand-500/40 hover:shadow-brand-400/60 hover:scale-110 backdrop-blur-sm border-2 border-brand-300/30 transition-all duration-300 flex items-center justify-center hidden opacity-0"
         aria-label="Scroll to top"
       >
-        <i class="fa-solid fa-arrow-up text-lg"></i>
+        <i class="bi bi-arrow-up text-lg"></i>
       </button>
 
       <!-- TOAST ALERTS NOTIFICATIONS -->
       <div
-        id="toastNotification"
+        id="toastNotification" role="status" aria-live="polite"
         class="fixed bottom-24 left-1/2 -translate-x-1/2 z-[100] flex items-center gap-3 px-6 py-4 rounded-2xl shadow-2xl backdrop-blur-md border hidden transition-all duration-300 translate-y-4"
       >
         <span id="toastIcon"></span>
@@ -909,17 +886,20 @@
         ></p>
         <button
           id="closeToast"
+          aria-label="Dismiss notification"
+          type="button"
           class="ml-4 hover:opacity-70 transition-opacity"
         >
-          <i class="fa-solid fa-xmark text-lg"></i>
+          <i class="bi bi-x-lg text-lg"></i>
         </button>
       </div>
     </div>
 
     <!-- jQuery CDN -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="vendor/jquery/jquery.min.js"></script>
     <!-- Main jQuery & dynamic components initialization script -->
     <script src="assets/js/project-core.js"></script>
+    <script src="assets/js/icon-map.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/footer.js" defer></script>
 

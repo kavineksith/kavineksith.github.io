@@ -4,17 +4,161 @@
   "projects": [
     {
       "id": "kavineksith-github-io",
-      "title": "kavineksith.github.io",
+      "title": "kavineksith.github.io — Personal Portfolio",
       "category": "static-site",
       "tags": [
         "Portfolio",
-        "GitHub Pages"
+        "Static Site",
+        "JSON-driven"
       ],
       "lang": "HTML/CSS",
+      "languages": [
+        "HTML",
+        "SCSS",
+        "JavaScript"
+      ],
       "status": "completed",
-      "description": "Source repository for this personal portfolio website, hosted on GitHub Pages.",
-      "source_code": "https://github.com/kavineksith/kavineksith.github.io",
-      "live_preview": "https://kavineksith.github.io/"
+      "icon": "bi bi-house-gear",
+      "stack": [
+        "HTML5",
+        "Tailwind CSS (CLI build)",
+        "SCSS",
+        "jQuery",
+        "JSON data layer",
+        "Bootstrap Icons",
+        "Self-hosted fonts"
+      ],
+      "highlights": [
+        "JSON-driven portfolio: projects, skills, technologies and credentials all live in editable data files",
+        "Multi-page searchable catalog with status, category, language and link filters",
+        "Fully self-hosted assets — fonts, icons and scripts vendored, no CDN dependency"
+      ],
+      "description": "This portfolio site — a light liquid-glass themed, JSON-driven static site with a searchable multi-page project catalog.",
+      "live_preview": "https://kavineksith.github.io/",
+      "source_code": "https://github.com/kavineksith/kavineksith.github.io"
+    },
+    {
+      "id": "fm-qr-code-component",
+      "title": "Frontend Mentor — QR Code Component",
+      "category": "static-site",
+      "tags": [
+        "Frontend Mentor",
+        "Challenge",
+        "Responsive"
+      ],
+      "lang": "HTML/CSS",
+      "languages": [
+        "HTML",
+        "Sass"
+      ],
+      "status": "completed",
+      "icon": "bi bi-qr-code",
+      "stack": [
+        "HTML5",
+        "Sass",
+        "Responsive layout",
+        "Flexbox"
+      ],
+      "highlights": [
+        "Responsive QR code component built independently from the Frontend Mentor design",
+        "Semantic HTML5 with Sass-compiled styles",
+        "Deployed live on GitHub Pages"
+      ],
+      "description": "A responsive QR code component built independently with HTML5 and Sass, based on a Frontend Mentor design challenge.",
+      "live_preview": "https://kavineksith.github.io/frontend-mentor-qr-code-component-challenge/",
+      "source_code": "https://github.com/kavineksith/frontend-mentor-qr-code-component-challenge"
+    },
+    {
+      "id": "fm-blog-preview-card",
+      "title": "Frontend Mentor — Blog Preview Card",
+      "category": "static-site",
+      "tags": [
+        "Frontend Mentor",
+        "Challenge",
+        "Card UI"
+      ],
+      "lang": "HTML/CSS",
+      "languages": [
+        "HTML",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-card-heading",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "Responsive layout"
+      ],
+      "highlights": [
+        "Responsive blog preview card with tag badges, author meta and hover states",
+        "Built independently with HTML5 and CSS3 from the Frontend Mentor design",
+        "Deployed live on GitHub Pages"
+      ],
+      "description": "A responsive blog preview card built independently with HTML5 and CSS3, based on a Frontend Mentor design challenge.",
+      "live_preview": "https://kavineksith.github.io/frontend-mentor-blog-preview-card-challenge/",
+      "source_code": "https://github.com/kavineksith/frontend-mentor-blog-preview-card-challenge"
+    },
+    {
+      "id": "fm-social-links-profile",
+      "title": "Frontend Mentor — Social Links Profile",
+      "category": "static-site",
+      "tags": [
+        "Frontend Mentor",
+        "Challenge",
+        "Profile UI"
+      ],
+      "lang": "HTML/CSS",
+      "languages": [
+        "HTML",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-person-circle",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "Flexbox",
+        "Reusable CSS classes"
+      ],
+      "highlights": [
+        "Social links profile card with semantic HTML5 and modern CSS3",
+        "Flexbox layout with reusable CSS class patterns",
+        "Deployed live on GitHub Pages"
+      ],
+      "description": "A responsive social links profile card built with semantic HTML5 and modern CSS3, featuring Flexbox layouts and reusable CSS classes.",
+      "live_preview": "https://kavineksith.github.io/frontend-mentor-social-links-profile-challenge/",
+      "source_code": "https://github.com/kavineksith/frontend-mentor-social-links-profile-challenge"
+    },
+    {
+      "id": "fm-recipe-page",
+      "title": "Frontend Mentor — Recipe Page",
+      "category": "static-site",
+      "tags": [
+        "Frontend Mentor",
+        "Challenge",
+        "Typography"
+      ],
+      "lang": "HTML/CSS",
+      "languages": [
+        "HTML",
+        "CSS"
+      ],
+      "status": "completed",
+      "icon": "bi bi-egg-fried",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "Custom typography",
+        "Semantic lists & tables"
+      ],
+      "highlights": [
+        "Recipe page with custom typography, preparation details, ingredient lists and nutrition tables",
+        "Semantic HTML5 structure with accessible list and table markup",
+        "Deployed live on GitHub Pages"
+      ],
+      "description": "A responsive recipe page built with semantic HTML5 and modern CSS3, featuring custom typography, preparation details, ingredients and nutrition tables.",
+      "live_preview": "https://kavineksith.github.io/frontend-mentor-recipe-page-challenge/",
+      "source_code": "https://github.com/kavineksith/frontend-mentor-recipe-page-challenge"
     }
   ]
 }

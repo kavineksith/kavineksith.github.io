@@ -4,50 +4,93 @@
   "projects": [
     {
       "id": "rust-tutorial-beginner-to-intermediate",
-      "title": "Rust Tutorial — Beginner to Intermediate Level",
+      "title": "Rust Tutorial — Beginner to Intermediate",
       "category": "tutorials",
       "tags": [
         "Rust",
         "Tutorial",
-        "Course"
+        "Learning Path"
       ],
       "lang": "Rust",
+      "languages": [
+        "Rust",
+        "Markdown"
+      ],
       "status": "completed",
-      "description": "A complete, self-paced Rust course of 51 chapters taking learners from \"Hello World\" through ownership, borrowing, lifetimes, traits, generics, closures, iterators, macros, async/await, FFI and idiomatic Rust patterns, organized into 10 progressive thematic modules.",
-      "source_code": "https://github.com/kavineksith/Rust-Tutorial-Beginner-to-Intermediate-Level",
-      "live_preview": ""
+      "icon": "bi bi-journal-code",
+      "stack": [
+        "Rust",
+        "Cargo",
+        "Markdown documentation"
+      ],
+      "highlights": [
+        "Structured Rust learning path from beginner syntax to intermediate patterns",
+        "Runnable examples with Cargo projects throughout",
+        "Progressive difficulty with practical exercises"
+      ],
+      "description": "A structured Rust tutorial covering beginner to intermediate level — syntax, ownership, borrowing and practical patterns with runnable examples.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Rust-Tutorial-Beginner-to-Intermediate-Level"
     },
     {
       "id": "mysql-tutorial-beginner-to-advanced",
-      "title": "MySQL Tutorial — Beginner to Advanced Level",
+      "title": "MySQL Tutorial — Beginner to Advanced",
       "category": "tutorials",
       "tags": [
         "MySQL",
         "SQL",
-        "Tutorial",
-        "Database"
+        "Tutorial"
       ],
       "lang": "SQL",
+      "languages": [
+        "SQL",
+        "Markdown"
+      ],
       "status": "completed",
-      "description": "A textbook-depth SQL course using a single runnable e-commerce database (ecom), covering core SQL through advanced MySQL features (window functions, recursive CTEs, JSON, triggers, transactions, performance, security) with 80 graded exercises and full solutions.",
-      "source_code": "https://github.com/kavineksith/MySQL-Tutorial-Beginner-to-Advanced-Level",
-      "live_preview": ""
+      "icon": "bi bi-database",
+      "stack": [
+        "MySQL",
+        "SQL",
+        "Markdown documentation"
+      ],
+      "highlights": [
+        "Complete MySQL learning path from basic SELECTs to advanced query optimisation",
+        "Schema design, indexing and transaction topics covered",
+        "Copy-paste-ready SQL examples for every lesson"
+      ],
+      "description": "A MySQL tutorial spanning beginner to advanced level — queries, joins, indexing, stored procedures and optimisation techniques.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/MySQL-Tutorial-Beginner-to-Advanced-Level"
     },
     {
       "id": "tkinter-gui-design-guide",
-      "title": "Tkinter GUI Design Guide for Python Applications",
+      "title": "Tkinter GUI Design Guide",
       "category": "tutorials",
       "tags": [
         "Python",
         "Tkinter",
-        "GUI",
-        "Guide"
+        "GUI"
       ],
       "lang": "Python",
+      "languages": [
+        "Python",
+        "Markdown"
+      ],
       "status": "completed",
-      "description": "A complete, practical guide to designing professional desktop GUIs with Python's built-in tkinter library and the themed ttk widget set, covering nine progressive sections with 20 runnable example files, drop-in scaffolds and reference docs.",
-      "source_code": "https://github.com/kavineksith/Tkinter-GUI-Design-Guide-for-Python-Applications",
-      "live_preview": ""
+      "icon": "bi bi-window-desktop",
+      "stack": [
+        "Python",
+        "Tkinter",
+        "Markdown documentation"
+      ],
+      "highlights": [
+        "GUI design guide for Python applications using Tkinter",
+        "Layout, styling and widget-pattern recipes",
+        "Complete working examples for every pattern"
+      ],
+      "description": "A Tkinter GUI design guide for Python applications — layout management, styling, custom widgets and complete app patterns.",
+      "live_preview": "",
+      "source_code": "https://github.com/kavineksith/Tkinter-GUI-Design-Guide-for-Python-Applications"
     }
   ]
 }

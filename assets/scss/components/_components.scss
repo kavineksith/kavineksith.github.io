@@ -1,0 +1,242 @@
+// =====================================================================
+// COMPONENTS — reusable UI pieces: glass panels, cards, buttons, tabs,
+// toast, hero decorations
+// =====================================================================
+
+// ---------------------------------------------------------------------
+// Liquid Glass Panel — shared across cards, tabs, modals, mobile menu
+// ---------------------------------------------------------------------
+.glass-panel {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.7),
+    rgba(255, 255, 255, 0.3)
+  );
+  backdrop-filter: blur(1em) saturate(180%);
+  -webkit-backdrop-filter: blur(1em) saturate(180%);
+  border: 0.0625rem solid rgba(255, 255, 255, 0.7);
+  box-shadow:
+    0 1.25em 2.5em -1.5em rgba(15, 23, 42, 0.14),
+    inset 0 0.0625rem 0 rgba(255, 255, 255, 0.85);
+  transition:
+    box-shadow 0.4s ease,
+    border-color 0.4s ease,
+    background 0.4s ease;
+
+  // Glossy top-sheen highlight
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.45) 0%,
+      rgba(255, 255, 255, 0) 45%
+    );
+    pointer-events: none;
+  }
+
+  // Keep panel content above the sheen overlay
+  > * {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Text gradient utility (brand headings)
+// ---------------------------------------------------------------------
+.text-gradient {
+  background-image: linear-gradient(
+    90deg,
+    var(--brand-500),
+    var(--brand-600),
+    var(--brand-800)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+// ---------------------------------------------------------------------
+// Buttons — brand & ghost variants with keyboard focus rings
+// ---------------------------------------------------------------------
+.btn-brand,
+.btn-ghost {
+  @include focus-ring;
+}
+
+// ---------------------------------------------------------------------
+// Project card link (catalog cards + homepage showcase cards)
+// ---------------------------------------------------------------------
+.project-card-link {
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+
+  &:hover {
+    transform: translateY(-0.5rem) scale(1.015);
+  }
+
+  &:focus-visible {
+    outline: 0.1875em solid var(--brand-600);
+    outline-offset: 0.25rem;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Tech card — Technologies grid tiles
+// ---------------------------------------------------------------------
+.tech-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.65),
+    rgba(255, 255, 255, 0.25)
+  );
+  backdrop-filter: blur(0.875em) saturate(180%);
+  -webkit-backdrop-filter: blur(0.875em) saturate(180%);
+  border: 0.0625rem solid rgba(255, 255, 255, 0.7);
+  border-radius: $radius-lg;
+  cursor: pointer;
+  transition:
+    transform $transition-base,
+    box-shadow $transition-base,
+    border-color $transition-base,
+    background $transition-base;
+  box-shadow:
+    0 0.5em 1.5em -0.5em rgba(15, 23, 42, 0.1),
+    inset 0 0.0625rem 0 rgba(255, 255, 255, 0.85);
+
+  // Glossy top-sheen highlight, the signature "liquid glass" reflection
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.55) 0%,
+      rgba(255, 255, 255, 0) 55%
+    );
+    pointer-events: none;
+  }
+
+  img,
+  i {
+    position: relative;
+    z-index: 1;
+    transition: transform $transition-base;
+  }
+
+  &:hover {
+    transform: translateY(-0.375em) scale(1.03);
+    border-color: rgba(59, 130, 246, 0.45);
+    background: linear-gradient(
+      135deg,
+      rgba(239, 246, 255, 0.85),
+      rgba(255, 255, 255, 0.4)
+    );
+    box-shadow:
+      0 1em 2.5em -0.75em rgba(37, 99, 235, 0.35),
+      inset 0 0.0625rem 0 rgba(255, 255, 255, 0.9);
+
+    img,
+    i {
+      transform: scale(1.15);
+    }
+  }
+}
+
+// ---------------------------------------------------------------------
+// Modal transition
+// ---------------------------------------------------------------------
+.modal-content-box {
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+
+  &.show {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+// ---------------------------------------------------------------------
+// Credentials tab bar — single row that scrolls sideways (touch swipe or
+// mouse drag, see main.js). Scrollbar hidden; edge fades appear only when
+// there is more content in that direction.
+// ---------------------------------------------------------------------
+.cred-tabs-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  --fade-left: 0em;
+  --fade-right: 0em;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  > * {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  // Auto margins centre the tabs when they fit, and fall back to a normal
+  // left-aligned scroll when they overflow (justify-center would clip the
+  // first tab).
+  > :first-child {
+    margin-left: auto;
+  }
+
+  > :last-child {
+    margin-right: auto;
+  }
+
+  &.is-dragging {
+    cursor: grabbing;
+
+    > * {
+      pointer-events: none;
+    }
+  }
+
+  &.fade-left,
+  &.fade-right {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--fade-left),
+      #000 calc(100% - var(--fade-right)),
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--fade-left),
+      #000 calc(100% - var(--fade-right)),
+      transparent 100%
+    );
+  }
+
+  &.fade-left {
+    --fade-left: 2em;
+  }
+
+  &.fade-right {
+    --fade-right: 2em;
+  }
+}

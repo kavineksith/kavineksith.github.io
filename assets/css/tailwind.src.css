@@ -1,0 +1,7 @@
+/* Tailwind source entry — compiled to assets/css/tailwind.css by the CLI.
+   The brand theme, em-based screens and safelisted runtime classes live in
+   tailwind.config.js. Custom components and design tokens live in the SCSS
+   layer (assets/scss/, compiled to assets/css/styles.css). */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

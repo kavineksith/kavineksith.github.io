@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://api.github.com; object-src 'none'; frame-ancestors 'none';"
+    />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Permissions-Policy"
+      content="camera=(), microphone=(), geolocation=(), payment=()"
+    />
+    <title>Page Not Found — Kavin Eksith</title>
+    <meta
+      name="description"
+      content="The page you were looking for does not exist. Browse Kavin Eksith's portfolio: web projects, CLI tools, GitHub repositories and featured work."
+    />
+    <!-- Absolute paths: this page is served for missing URLs at ANY depth,
+         so relative asset paths would break. Site is hosted at the domain root. -->
+    <link rel="icon" href="/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="/assets/css/tailwind.css" />
+    <link rel="preload" href="/vendor/fonts/Sora-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/vendor/fonts/fonts.css" />
+    <link rel="stylesheet" href="/vendor/bootstrap-icons/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body
+    class="min-h-screen bg-gradient-to-b from-slate-50 via-white to-brand-50/40 text-slate-700 antialiased"
+  >
+    <div class="relative z-10 flex min-h-screen flex-col">
+      <main id="main-content" class="flex flex-1 items-center justify-center px-6 py-24">
+        <div class="glass-panel w-full max-w-2xl rounded-3xl border border-white/60 p-10 text-center md:p-16">
+          <div class="mx-auto mb-8 flex h-20 w-20 items-center justify-center rounded-3xl bg-brand-50 text-brand-600">
+            <i class="bi bi-compass text-4xl" aria-hidden="true"></i>
+          </div>
+          <p class="mb-3 font-mono text-sm font-semibold uppercase tracking-widest text-brand-600">
+            Error 404
+          </p>
+          <h1 class="mb-4 font-serif text-3xl font-bold text-slate-900 md:text-5xl">
+            This page took a wrong turn
+          </h1>
+          <p class="mx-auto mb-10 max-w-md text-slate-500">
+            The address
+            <span id="requested-path" class="break-all rounded bg-slate-100 px-2 py-0.5 font-mono text-xs text-slate-700"></span>
+            doesn't exist on this site. It may have been moved, renamed, or
+            never existed. Pick a destination below to get back on track.
+          </p>
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <a
+              href="/"
+              class="flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-brand-500 to-brand-700 px-6 py-4 font-medium text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg"
+            >
+              <i class="bi bi-house-door" aria-hidden="true"></i> Home
+            </a>
+            <a
+              href="/pages/projects.html"
+              class="flex items-center justify-center gap-2 rounded-2xl border border-brand-200 bg-white px-6 py-4 font-medium text-slate-900 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-600"
+            >
+              <i class="bi bi-grid-fill" aria-hidden="true"></i> All Projects
+            </a>
+            <a
+              href="/pages/web-projects.html"
+              class="flex items-center justify-center gap-2 rounded-2xl border border-brand-200 bg-white px-6 py-4 font-medium text-slate-900 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-600"
+            >
+              <i class="bi bi-globe" aria-hidden="true"></i> Web Projects
+            </a>
+            <a
+              href="/pages/cli-projects.html"
+              class="flex items-center justify-center gap-2 rounded-2xl border border-brand-200 bg-white px-6 py-4 font-medium text-slate-900 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-600"
+            >
+              <i class="bi bi-terminal" aria-hidden="true"></i> CLI Tools
+            </a>
+            <a
+              href="/pages/github-projects.html"
+              class="flex items-center justify-center gap-2 rounded-2xl border border-brand-200 bg-white px-6 py-4 font-medium text-slate-900 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-600"
+            >
+              <i class="bi bi-github" aria-hidden="true"></i> GitHub Projects
+            </a>
+            <a
+              href="/pages/portfolio-projects.html"
+              class="flex items-center justify-center gap-2 rounded-2xl border border-brand-200 bg-white px-6 py-4 font-medium text-slate-900 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-600"
+            >
+              <i class="bi bi-star-fill" aria-hidden="true"></i> Portfolio
+            </a>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script>
+      // Show which URL failed (reading location is safe; no external calls).
+      (function () {
+        try {
+          var el = document.getElementById('requested-path');
+          if (el) el.textContent = decodeURIComponent(window.location.pathname) || '/';
+        } catch (e) { /* ignore */ }
+      })();
+    </script>
+  </body>
+</html>
